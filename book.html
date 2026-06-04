@@ -1,121 +1,47 @@
 <!DOCTYPE html>
-
-<html>
-
+<html lang="ja">
 <head>
-  <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
-
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Masahiro Kato</title>
-
-  <link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" rel="stylesheet"
-    integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
-
-  <link rel="stylesheet" href="https://code.getmdl.io/1.3.0/material.min.css">
+  <title>Books - Masahiro Kato</title>
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
   <link rel="stylesheet" href="styles.css">
-  <style>
-    #view-source {
-      position: fixed;
-      display: block;
-      right: 0;
-      bottom: 0;
-      margin-right: 40px;
-      margin-bottom: 40px;
-      z-index: 900;
-    }
-  </style>
-
 </head>
-
 <body>
-  <div id="home"></div>
-
-  <div class="top-image">
-    <div class="mdl-layout mdl-js-layout mdl-layout--fixed-header">
-      <div class="android-header mdl-layout__header mdl-layout__header--waterfall">
-        <!--navbar-inverseで黒色のナビゲーションへ-->
-        <nav class="navbar navbar-inverse navbar-fixed-top">
-
-          <!--ウィンドウ幅に合わせて可変-->
-          <div class="container-fluid">
-            <div class="navbar-header"></div>
-
-            <div class="container">
-              <div class="row">
-
-                <div id="navbar" class="navbar-collapse collapse">
-                  <ul class="nav navbar-nav navbar-left">
-                    <li class="li_style2"><a href="https://masakat0.github.io/">Home</a>
-                    <li class="li_style2"><a href="https://masakat0.github.io/research">Research</a></li>
-                    <li class="li_style2"><a href="https://masakat0.github.io/book">Books</a></li>
-                    <li class="li_style2"><a href="https://github.com/MasaKat0/LectureMaterials">Lecture</a></li>
-                    <li class="li_style2"><a href="#">Calligraphy</a></li>
-                    <li class="li_style2"><a href="#">Misc.</a></li>
-                  </ul>
-
-
-                  <ul class="nav navbar-nav navbar-right">
-                    <li class="li_style2"><a href="https://github.com/MasaKat0" target="_blank">Github</a></li>
-                    <li class="li_style2"><a href="https://speakerdeck.com/masakat0" target="_blank">SpeakerDeck</a></li>
-                    <li class="li_style2"><a href="https://www.instagram.com/mkat0/?hl=ja" target="_blank">Instagram</a></li>
-                    <li class="li_style2"><a href="https://twitter.com/masakat0" target="_blank">Twitter</a></li>
-                    <li class="li_style2"><a href="/materials/CurriculumVitae.pdf" target="_blank">CV</a></li>
-                  </ul>
-
-                </div>
-                <!--/.nav-collapse -->
-              </div>
-              <!--/.row -->
-            </div>
-          </div>
-          <!--/.container-fluid -->
-        </nav>
-      </div>
+<header class="site-header">
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-group">
+      <a href="index.html">Home</a>
+      <a href="research.html">Research</a>
+      <a href="book.html" aria-current="page">Books</a>
+      <a href="japanese.html">日本語</a>
     </div>
-  </div>
-
-
-  <div class="section-page">
-    <div class="section-title mdl-typography--display-1-color-contrast">
-      <a name="publications"></a>
-      Books
+    <div class="nav-group">
+      <a href="https://www.linkedin.com/in/masahiro-kat0/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/MasaKat0" target="_blank" rel="noopener noreferrer">Github</a>
+      <a href="https://speakerdeck.com/masakat0" target="_blank" rel="noopener noreferrer">SpeakerDeck</a>
+      <a href="https://www.instagram.com/mkat0/?hl=ja" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://twitter.com/masakat0" target="_blank" rel="noopener noreferrer">Twitter</a>
+      <a href="materials/CurriculumVitae.pdf" target="_blank" rel="noopener">CV</a>
     </div>
-    <div class="section-sentence">
-      <ol reversed>
-        <li> Scott Cunningham（著），加藤真大，河中祥吾，白木紀行，冨田燿志，早川裕太，兵頭亮介，藤田光明，邊土名朝飛，森脇大輔，安井翔太（翻訳）<br>
-          <b>「因果推論入門〜ミックステープ：基礎から現代的アプローチまで」</b><a href="https://www.amazon.co.jp/dp/4297134179/ref=sspa_dk_detail_2?psc=1&pd_rd_i=4297134179&pd_rd_w=NjupR&content-id=amzn1.sym.f293be60-50b7-49bc-95e8-931faf86ed1e&pf_rd_p=f293be60-50b7-49bc-95e8-931faf86ed1e&pf_rd_r=3EKC73WMXZT7SGMKX453&pd_rd_wg=56Q3p&pd_rd_r=d5432a09-3b9c-463b-bb91-b9e2df1193a6&s=books&sp_csd=d2lkZ2V0TmFtZT1zcF9kZXRhaWw&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEyMlJORVI0UjJLMUs5JmVuY3J5cHRlZElkPUExMDM2MjU2MUxMODg3Ulo3Sk5MQiZlbmNyeXB0ZWRBZElkPUEzVDY3QzhUNUo4UFZTJndpZGdldE5hbWU9c3BfZGV0YWlsJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==">[amazon]</a>
-          <br>
-          Japanese translation of "Causal Inference The Mixtape" by Scott Cunningham.
-          <br>
-        </li>
-      </ol>
-    </div>
-    <div class="section-title mdl-typography--display-1-color-contrast">
-      <a name="publications"></a>
-      Books in Progress
-    </div>
-    <div class="section-sentence">
-      <ol reversed>
-        <li> 加藤真大<br>
-          <b>「機械学習と計量経済学」</b>
-          <br>
-          <a href="https://sites.google.com/view/mlecon/%E3%83%9B%E3%83%BC%E3%83%A0">[Project page]</a>
-          <br>
-        </li>
-        <li> 仙石裕明，加藤真大，宮本旺周，高龍野，村上大輔<br>
-          <b>「Pythonで学ぶ地理情報データ解析」</b>
-          <br>
-        </li>
-        <li> 加藤真大<br>
-          <b>「Pythonで学ぶ計量経済学」</b>
-          <br>
-        </li>
-      </ol>
-    </div>
-  </div>
-
-
+  </nav>
+</header>
+<main>
+  <h1 class="page-title">Books</h1>
+  <section class="section-page" aria-labelledby="books-title">
+    <h2 id="books-title" class="section-title">Books</h2>
+    <ol class="publication-list" reversed>
+      <li>Scott Cunningham（著），加藤真大，河中祥吾，白木紀行，冨田燿志，早川裕太，兵頭亮介，藤田光明，邊土名朝飛，森脇大輔，安井翔太（翻訳）<br><span class="book-title">「因果推論入門〜ミックステープ：基礎から現代的アプローチまで」</span> <a href="https://www.amazon.co.jp/dp/4297134179" target="_blank" rel="noopener noreferrer">[amazon]</a><br><span class="meta">Japanese translation of "Causal Inference The Mixtape" by Scott Cunningham.</span></li>
+    </ol>
+  </section>
+  <section class="section-page" aria-labelledby="books-progress-title">
+    <h2 id="books-progress-title" class="section-title">Books in Progress</h2>
+    <ol class="publication-list" reversed>
+      <li>加藤真大<br><span class="book-title">「機械学習と計量経済学」</span><br><a href="https://sites.google.com/view/mlecon/%E3%83%9B%E3%83%BC%E3%83%A0" target="_blank" rel="noopener noreferrer">[Project page]</a></li>
+      <li>仙石裕明，加藤真大，宮本旺周，高龍野，村上大輔<br><span class="book-title">「Pythonで学ぶ地理情報データ解析」</span></li>
+      <li>加藤真大<br><span class="book-title">「Pythonで学ぶ計量経済学」</span></li>
+    </ol>
+  </section>
+</main>
 </body>
-
 </html>

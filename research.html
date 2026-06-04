@@ -1,266 +1,115 @@
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-  <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
-
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Masahiro Kato</title>
-
-  <link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" rel="stylesheet"
-    integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
-
-  <link rel="stylesheet" href="https://code.getmdl.io/1.3.0/material.min.css">
+  <title>Research - Masahiro Kato</title>
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
   <link rel="stylesheet" href="styles.css">
-  <style>
-    #view-source {
-      position: fixed;
-      display: block;
-      right: 0;
-      bottom: 0;
-      margin-right: 40px;
-      margin-bottom: 40px;
-      z-index: 900;
-    }
-  </style>
-
 </head>
-
 <body>
-  <div id="home"></div>
-
-  <div class="top-image">
-    <div class="mdl-layout mdl-js-layout mdl-layout--fixed-header">
-        <div class="android-header mdl-layout__header mdl-layout__header--waterfall">
-        <!--navbar-inverseで黒色のナビゲーションへ-->
-        <nav class="navbar navbar-inverse navbar-fixed-top">
-    
-            <!--ウィンドウ幅に合わせて可変-->
-            <div class="container-fluid">
-            <div class="navbar-header"></div>
-    
-            <div class="container">
-                <div class="row">
-    
-                <div id="navbar" class="navbar-collapse collapse">
-                    <ul class="nav navbar-nav navbar-left">
-                    <li class="li_style2"><a href="https://masakat0.github.io/">Home</a>
-                    <li class="li_style2"><a href="https://masakat0.github.io/research">Research</a></li>
-                    <li class="li_style2"><a href="https://masakat0.github.io/book">Books</a></li>
-                    <li class="li_style2"><a href="https://masakat0.github.io/japanese">日本語</a></li>
-                    <!--
-                    <li class="li_style2"><a href="https://github.com/MasaKat0/LectureMaterials">Lecture</a></li>
-                    <li class="li_style2"><a href="#">Calligraphy</a></li>
-                    -->
-                    </ul>
-    
-    
-                    <ul class="nav navbar-nav navbar-right">
-                    <li class="li_style2"><a href="https://www.linkedin.com/in/masahiro-kat0/" target="_blank">LinkedIn</a></li>
-                    <li class="li_style2"><a href="https://github.com/MasaKat0" target="_blank">Github</a></li>
-                    <li class="li_style2"><a href="https://speakerdeck.com/masakat0" target="_blank">SpeakerDeck</a></li>
-                    <li class="li_style2"><a href="https://www.instagram.com/mkat0/?hl=ja" target="_blank">Instagram</a></li>
-                    <li class="li_style2"><a href="https://twitter.com/masakat0" target="_blank">Twitter</a></li>
-                    <li class="li_style2"><a href="/materials/CurriculumVitae.pdf" target="_blank">CV</a></li>
-                    </ul>
-    
-                </div>
-                <!--/.nav-collapse -->
-                </div>
-                <!--/.row -->
-            </div>
-            </div>
-            <!--/.container-fluid -->
-        </nav>
-        </div>
+<header class="site-header">
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-group">
+      <a href="index.html">Home</a>
+      <a href="research.html" aria-current="page">Research</a>
+      <a href="book.html">Books</a>
+      <a href="japanese.html">日本語</a>
     </div>
-  </div>
-
-  <div class="section-page">
-
-    <div class="section-title mdl-typography--display-1-color-contrast">
-      <a name="publications"></a>
-      Working Paper
+    <div class="nav-group">
+      <a href="https://www.linkedin.com/in/masahiro-kat0/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/MasaKat0" target="_blank" rel="noopener noreferrer">Github</a>
+      <a href="https://speakerdeck.com/masakat0" target="_blank" rel="noopener noreferrer">SpeakerDeck</a>
+      <a href="https://www.instagram.com/mkat0/?hl=ja" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://twitter.com/masakat0" target="_blank" rel="noopener noreferrer">Twitter</a>
+      <a href="materials/CurriculumVitae.pdf" target="_blank" rel="noopener">CV</a>
     </div>
-    <div class="section-sentence">
-      <ol reversed>
-        <li> Masahiro Kato<br>
-          Adaptive Generalized Neyman Allocation: Local Asymptotic Minimax Optimal Best Arm Identification
-        </li>
-        <li> Masahiro Kato, Kota Matsui, and Ryo Inokuchi
-          <br>
-          Double Debiased Covariate Shift Adaptation Robust to Density-Ratio Estimation
-          <br>
-          Submitted</a>
-        </li>
-        <li> Masahiro Kato, Kyohei Okumura, Takuya Ishihara, and Toru Kitagawa<br>
-          Adaptive Experimental Design for Policy Learning
-        </li>
-        <li> Cabel, D., Sugasawa, S., Kato, M., Takanashi, K. and  McAlinn, K.,<br>
-        Bayesian spatial predictive synthesis
-        </li>
-        <li> Kato, M., and Ariu, K.,<br>
-          The Role of Contextual Information in Best Arm Identification<br>
-          First draft: 26 Jun 2021. <a href="https://arxiv.org/pdf/2106.14077">[arXiv]</a>
-          Reject and Resubmit for <i>Journal of Machine Learning Research (JMLR)</i></a>
-          <br>
-          Submitted</a>
-        </li>
-        <li> Ariu, K., Kato, M., Komiyama, J., and McAlinn, K.,(Alphabetical order)<br>
-          Policy Choice and Best Arm Identification: Comments on "Adaptive Treatment Assignment in Experiments for
-          Policy Choice"<br>
-          First draft: 16 Sep 2021. <a href="https://arxiv.org/abs/2109.08229">[arXiv]</a>
-          <br>
-          <i>Revise and Resubmit for Econometrica.</i></a>
-        </li>
-
-        <li> Kato, M., Nakagawa, K., Abe, K., and Morimura, T.,<br>
-          Direct Expected Quadratic Utility Maximization for Mean-Variance Controlled Reinforcement Learning
-          <br>
-          First draft: 29 Sept 2020; Update 3 Apr 2021. <a href="https://arxiv.org/pdf/2010.01404">[arXiv]</a>
-        </li>
-        <li> Kato, M., Ishihara, T., Honda, J., and Narita,
-          Y.,<br>
-          Efficient Adaptive Experimental Design for Average Treatment Effect Estimation
-          First draft: 13 Feb 2020; Update 1 Feb 2025. <a href="https://arxiv.org/abs/2002.05308">[arXiv]</a>
-          <br>
-          Revise and Resubmit for <i>Journal of the American Statistical Association (JASA)</i></a>
-        </li>
-      </ol>
-    </div>
-  </div>
-
-  <div class="section-page">
-    <div class="section-title mdl-typography--display-1-color-contrast">
-      <a name="publications"></a>
-      Conference Proceedings
-    </div>
-    <div class="section-sentence">
-      <ol reversed>
-        <li> Kato, M.*, Oga, A., Komatsubara, W., and Inokuchi, R.,<br>
-          Active Adaptive Experimental Design for Treatment Effect Estimation with Covariate Choices
-          <br>
-          In ICML 2024 <a href="https://arxiv.org/abs/2403.03589">[arXiv]</a>
-        </li>
-        <li> Kato, M.*, Imaizumi, M., and Minami, K.<br>
-          Unified Perspective on Probability Divergence via Maximum Likelihood Density Ratio Estimation: Bridging KL-Divergence and Integral Probability Metrics
-          <br>
-          In AISTATS 2023 <a href="https://arxiv.org/abs/2201.13127">[arXiv]</a>
-        </li>
-        <li> Yasui, S.*, and Kato, M.*, (* Equal
-          contribution)<br>
-          Learning Classifiers under Delayed Feedback with a Time Window Assumption
-          <br>
-          In KDD 2022 <a href="https://arxiv.org/abs/2009.13092">[arXiv]</a>
-        </li>
-        <li> Kato, M., Imaizumi, M., and Kakehi H., McAlinn, K., Yasui, S.<br>
-          Learning Causal Relationships from Conditional Moment Conditions by Importance Weighting
-          <br>
-          In ICLR 2022 (Spotlight) <a href="https://openreview.net/forum?id=7twQI5VnC8">[openreview]</a><a
-            href="https://arxiv.org/abs/2108.01312">[arXiv]</a><a href=" /materials/slide/npiv.pdf">[slide]</a><a
-            href=" /materials/poster/IWMM.pdf">[poster]</a>
-        </li>
-        <li> Kato, M., Yasui, S., and McAlinn, K.,<br>The Adaptive Doubly Robust Estimator for Policy Evaluation in
-          Adaptive Experiments and a Paradox Concerning Logging Policy.
-          <br> In NeurIPS 2021. <a href="https://arxiv.org/abs/2010.03792">[arXiv]</a>
-        </li>
-        <li> Kato, M., and Teshima, T.,<br>Non-negative Bregman divergence
-          minimization for deep direct density ratio estimation.
-          <br>In ICML 2021.
-        </li>
-        <li> Togashi, R., Kato, M., Otani, M., Sakai, T., and Satoh.
-          S.,<br>
-          Scalable Personalised Item Ranking through Parametric Density Estimation.
-          <br>In SIGIR 2021.
-        </li>
-        <li> Togashi, R., Kato, M., Otani, M., and Satoh.
-          S.,<br>Density-Ratio
-          Based Personalised Ranking from Implicit Feedback.
-          <br>In The Web Conference (WWW) 2021.
-        </li>
-        <li> Kato, M.*, Uehara, M.*, and Yasui, S., (* Equal
-          contribution)<br>Off-Policy Evaluation and Learning for External Validity under a Covariate
-          Shift.<br>In NeurIPS 2020 (Spotlight).
-        <li> Kato, M., Teshima, T., and Honda, J.,<br>
-          Learning from positive and unlabeled data with a selection bias.
-          <br>In ICLR 2019.
-          <a href="https://openreview.net/forum?id=rJzLciCqKm">[openreview]</a>
-        </li>
-      </ol>
-    </div>
-  </div>
-
-  <div class="section-page">
-    <div class="section-title mdl-typography--display-1-color-contrast">
-      <a name="publications"></a>
-      Journal
-    </div>
-    <div class="section-sentence">
-      <ol reversed>
-        <li> Komiyama, J., Ariu. K., Kato. M., and Qin, C.,<br>
-          Optimal simple regret in bayesian best arm identification<br>
-          <i>Mathematics of Operations Research.</i></a>
-        </li>
-        <li> Kato, M., and Ito. S.<br>
-          Best-of-Both-Worlds Linear Contextual Bandits<br>
-          <i>Transactions on Machine Learning Research.</i></a>
-        </li>
-      </ol>
-    </div>
-  </div>
-
-  <div class="section-page">
-    <div class="section-title mdl-typography--display-1-color-contrast">
-      <a name="publications"></a>
-      Workshop Presentation
-    </div>
-    <div class="section-sentence">
-      <ol reversed>
-        <li> Fukuda, A., Kato, M., McAlinn, K., and Takanashi, K.,<br>
-          Bayesian Predictive Synthetic Control Methods<br>
-          In ICML 2023 Workshop on Counterfactuals in Minds and Machines. 
-         <a href="https://drive.google.com/file/d/1veWTQTuWTx2gAMyh7VSZnenxsVqs1nla/view">[Google Drive]</a>
-        </li>
-        <li> Kato. M., Imaizumi, M., Ishihara, T., and Kitagawa, T.,<br>
-          Fixed-Budget Hypothesis Best Arm Identification: On the Information Loss in Experimental Design<br>
-          In ICML 2023 Workshop on New Frontiers in Learning, Control, and Dynamical Systems. 
-         <a href="https://openreview.net/forum?id=YW759zSpKA">[openreview]</a>
-        </li>
-        <li> Kato. M., Imaizumi, M., Ishihara, T., and Kitagawa, T.,<br>
-          Semiparametric Best Arm Identification with Contextual Information<br>
-          In IBIS. 
-         <a href="https://arxiv.org/abs/2209.07330v4">[arXiv]</a>
-         <a href="/materials/poster/IBIS.pdf">[poster]</a>
-        </li>
-        <li> Kato, M., Imaizumi, M., McAlinn, K., Yasui, S., and Kakehi H.<br>
-          Learning Causal Relationships from Conditional Moment Conditions by Importance Weighting
-          <br>
-          In NeurIPS 2021 Workshop on Machine Learning meets Econometrics. <a
-            href="https://arxiv.org/abs/2108.01312">[arXiv]</a>
-        </li>
-        <li> Kato, M., Nakagawa, K., Abe, K., and Morimura, T.,<br>
-          Direct Expected Quadratic Utility Maximization for Mean-Variance Controlled Reinforcement Learning
-          <br>
-          In NeurIPS 2021 Workshop on Deep Reinforcement Learning. <a
-            href="https://arxiv.org/pdf/2010.01404">[arXiv]</a>
-        </li>
-        <li> Kato, M., Yasui, S., and McAlinn, K.,<br>The Adaptive Doubly Robust Estimator for Policy Evaluation in
-          Adaptive Experiments.
-          <br> In ICML 2021 Workshop on The Neglected Assumptions In Causal Inference. <a
-            href="https://arxiv.org/abs/2010.03792">[arXiv]</a>
-        </li>
-        <li> Kato, M., Ishihara, T., Honda, J., and Narita,
-          Y.,<br>Adaptive
-          Experimental Design for Efficient Treatment Effect Estimation.
-          <br>In NeurIPS 2020 Workshop on Causal Discovery & Causality-Inspired Machine Learning.
-        </li>
-      </ol>
-    </div>
-  </div>
-
-
+  </nav>
+</header>
+<main>
+  <h1 class="page-title">Research</h1>
+  <section class="section-page" aria-labelledby="working-paper-title">
+    <h2 id="working-paper-title" class="section-title">Working Papers</h2>
+    <ol class="publication-list">
+      <li>Masahiro Kato, Kyohei Okumura, Takuya Ishihara, and Toru Kitagawa<br><span class="publication-title">Adaptive Experimental Design for Policy Learning</span> <a href="https://arxiv.org/abs/2401.03756" target="_blank" rel="noopener noreferrer">[arXiv]</a></li>
+      <li>Masahiro Kato, Kei Nakagawa, Kenshi Abe, Tetsuro Morimura, and Kentaro Baba<br><span class="publication-title">Direct Expected Quadratic Utility Maximization for Mean-Variance Controlled Reinforcement Learning</span><br><span class="meta">First draft: 29 Sept 2020; updated 3 Apr 2021.</span> <a href="https://arxiv.org/abs/2010.01404" target="_blank" rel="noopener noreferrer">[arXiv]</a></li>
+      <li>Masahiro Kato, Kota Matsui, and Ryo Inokuchi<br><span class="publication-title">Double Debiased Covariate Shift Adaptation Robust to Density-Ratio Estimation</span> <a href="https://arxiv.org/abs/2310.16638" target="_blank" rel="noopener noreferrer">[arXiv]</a><br><span class="meta">Submitted.</span></li>
+      <li>Masahiro Kato<br><span class="publication-title">Adaptive Generalized Neyman Allocation: Local Asymptotic Minimax Optimal Best Arm Identification</span> <a href="https://arxiv.org/abs/2405.19317" target="_blank" rel="noopener noreferrer">[arXiv]</a><br><span class="meta">Submitted.</span></li>
+      <li>Kaito Ariu, Masahiro Kato, Jupei Komiyama, Kenichiro McAlinn, and Chao Qin<br><span class="publication-title">A Comment on "Adaptive Treatment Assignment in Experiments for Policy Choice"</span><br><span class="meta">Revise and Resubmit for <i>Econometrica</i>.</span> <a href="https://arxiv.org/abs/2109.08229" target="_blank" rel="noopener noreferrer">[arXiv]</a></li>
+      <li>Masahiro Kato, Takuya Ishihara, Junya Honda, and Yusuke Narita<br><span class="publication-title">Efficient Adaptive Experimental Design for Average Treatment Effect Estimation</span><br><span class="meta">First draft: 13 Feb 2020.</span> <a href="https://arxiv.org/abs/2002.05308" target="_blank" rel="noopener noreferrer">[arXiv]</a><br><span class="meta">Revise and Resubmit for <i>Journal of the American Statistical Association (JASA)</i>.</span></li>
+    </ol>
+  </section>
+  <section class="section-page" aria-labelledby="international-conference-title">
+    <h2 id="international-conference-title" class="section-title">International Conference Proceedings</h2>
+    <ol class="publication-list">
+      <li>Masahiro Kato<br><span class="publication-title">General Bayesian Policy Learning</span><br><span class="meta">In the Conference on Uncertainty in Artificial Intelligence (UAI), 2026.</span></li>
+      <li>Masahiro Kato<br><span class="publication-title">ScoreMatchingRiesz: Score Matching for Debiased Machine Learning and Policy Path Estimation</span><br><span class="meta">In the International Conference on Machine Learning (ICML), 2026.</span></li>
+      <li>Kiet Q. H. Vo, Siu Lun Chau, Masahiro Kato, Yixin Wang, and Krikamol Muandet<br><span class="publication-title">Strategic Learning with Local Explanations as Feedback</span><br><span class="meta">In the International Conference on Artificial Intelligence and Statistics (AISTATS), 2026.</span> <a href="https://arxiv.org/abs/2502.04058" target="_blank" rel="noopener noreferrer">[arXiv]</a></li>
+      <li>Masahiro Kato, Fumiaki Kozai, and Ryo Inokuchi<br><span class="publication-title">PUATE: Semiparametric Efficient Average Treatment Effect Estimation from Treated (Positive) and Unlabeled Units</span><br><span class="meta">In the Advances in Neural Information Processing Systems (NeurIPS), 2025.</span> <a href="https://arxiv.org/abs/2501.19345" target="_blank" rel="noopener noreferrer">[arXiv]</a></li>
+      <li>Yuika Shiina*, Masahiro Kato, and Ryo Inokuchi<br><span class="publication-title">Analysis of the Keiki Watchers Survey using Independent Component Analysis and Linear Discriminant Analysis</span><br><span class="meta">In the 3rd International Conference on Computational and Data Sciences in Economics and Finance (CDEF), 2025.</span></li>
+      <li>Masahiro Kato*, Yuki Ikeda, Kentaro Baba, Takashi Imai, and Ryo Inokuchi<br><span class="publication-title">Learning from Double Positive and Unlabeled Data for Potential-Customer Identification</span><br><span class="meta">In the 3rd International Conference on Computational and Data Sciences in Economics and Finance (CDEF), 2025.</span> <a href="https://arxiv.org/abs/2506.00436" target="_blank" rel="noopener noreferrer">[arXiv]</a></li>
+      <li>Masahiro Kato*<br><span class="publication-title">Neyman Allocation for Two-Armed Gaussian Best-Arm Identification with Unknown Variances</span><br><span class="meta">In the 3rd International Conference on Computational and Data Sciences in Economics and Finance (CDEF), 2025.</span></li>
+      <li>Masahiro Kato* and Shinji Ito<br><span class="publication-title">LC-Tsallis-INF: Generalized Best-of-Both-Worlds Linear Contextual Bandits</span><br><span class="meta">In the International Conference on Artificial Intelligence and Statistics (AISTATS), 2025.</span> <a href="https://openreview.net/forum?id=JFDRlIELhm" target="_blank" rel="noopener noreferrer">[openreview]</a></li>
+      <li>Masahiro Kato*<br><span class="publication-title">Analysis of the Temporal Structure in Economic Condition Assessments</span><br><span class="meta">In IIAI International Congress on Advanced Applied Informatics (IIAI-AAI), 2024.</span> <a href="https://ieeexplore.ieee.org/abstract/document/10707884" target="_blank" rel="noopener noreferrer">[IEEE]</a></li>
+      <li>Masahiro Kato*, Kentaro Baba, Hibiki Kaibuchi, and Ryo Inokuchi<br><span class="publication-title">Bayesian Portfolio Optimization by Predictive Synthesis</span><br><span class="meta">In IIAI International Congress on Advanced Applied Informatics (IIAI-AAI), 2024.</span> <a href="https://ieeexplore.ieee.org/abstract/document/10708031/" target="_blank" rel="noopener noreferrer">[IEEE]</a></li>
+      <li>Masahiro Kato*, Akihiro Oga, Wataru Komatsubara, and Ryo Inokuchi<br><span class="publication-title">Active Adaptive Experimental Design for Treatment Effect Estimation with Covariate Choices</span><br><span class="meta">In the International Conference on Machine Learning (ICML, Oral 1.5%), 2024.</span> <span class="link-list"><a href="https://proceedings.mlr.press/v235/kato24a.html" target="_blank" rel="noopener noreferrer">[PMLR]</a><a href="https://speakerdeck.com/masakat0/active-adaptive-experimental-design-for-treatment-effect-estimation-with-covariate-choices" target="_blank" rel="noopener noreferrer">[slide]</a></span></li>
+      <li>Masahiro Kato*, Masaaki Imaizumi, and Kentaro Minami<br><span class="publication-title">Unified Perspective on Probability Divergence via Maximum Likelihood Density Ratio Estimation: Bridging KL-Divergence and Integral Probability Metrics</span><br><span class="meta">In the International Conference on Artificial Intelligence and Statistics (AISTATS), 2023.</span> <a href="https://arxiv.org/abs/2201.13127" target="_blank" rel="noopener noreferrer">[arXiv]</a></li>
+      <li>Shota Yasui* and Masahiro Kato* (*Equal contribution)<br><span class="publication-title">Learning Classifiers under Delayed Feedback with a Time Window Assumption</span><br><span class="meta">In the International Conference on Knowledge Discovery and Data Mining (KDD), 2022.</span> <a href="https://dl.acm.org/doi/abs/10.1145/3534678.3539372" target="_blank" rel="noopener noreferrer">[ACM]</a></li>
+      <li>Masahiro Kato*, Masaaki Imaizumi, Kenichiro McAlinn, Shota Yasui, and Haruo Kakehi<br><span class="publication-title">Learning Causal Models from Conditional Moment Restrictions by Importance Weighting</span><br><span class="meta">In the International Conference on Learning Representations (ICLR, Spotlight 4% 176/3391), 2022.</span> <span class="link-list"><a href="https://openreview.net/forum?id=7twQI5VnC8" target="_blank" rel="noopener noreferrer">[openreview]</a><a href="https://arxiv.org/abs/2108.01312" target="_blank" rel="noopener noreferrer">[arXiv]</a><a href="materials/slide/npiv.pdf" target="_blank" rel="noopener">[slide]</a><a href="materials/poster/IWMM.pdf" target="_blank" rel="noopener">[poster]</a></span></li>
+      <li>Masahiro Kato*, Kenichiro McAlinn, and Shota Yasui<br><span class="publication-title">The Adaptive Doubly Robust Estimator and a Paradox Concerning Logging Policy</span><br><span class="meta">In the Advances in Neural Information Processing Systems (NeurIPS), 2021.</span> <a href="https://openreview.net/forum?id=zyD5AiyLuzG" target="_blank" rel="noopener noreferrer">[openreview]</a></li>
+      <li>Masahiro Kato* and Takeshi Teshima<br><span class="publication-title">Non-negative Bregman Divergence Minimization for Deep Direct Density Ratio Estimation</span><br><span class="meta">In the International Conference on Machine Learning (ICML), 2021.</span> <a href="https://proceedings.mlr.press/v139/kato21a" target="_blank" rel="noopener noreferrer">[PMLR]</a></li>
+      <li>Riku Togashi, Masahiro Kato, Mayu Otani, Tetsuya Sakai, and Shin’ichi Satoh<br><span class="publication-title">Scalable Personalised Item Ranking through Parametric Density Estimation</span><br><span class="meta">In the Conference on Research and Development in Information Retrieval (SIGIR), 2021.</span> <a href="https://dl.acm.org/doi/10.1145/3404835.3462933" target="_blank" rel="noopener noreferrer">[ACM]</a></li>
+      <li>Riku Togashi, Masahiro Kato, Mayu Otani, and Shin’ichi Satoh<br><span class="publication-title">Density-Ratio Based Personalised Ranking from Implicit Feedback</span><br><span class="meta">In the Web Conference (WWW), 2021.</span> <a href="https://dl.acm.org/doi/10.1145/3442381.3450027" target="_blank" rel="noopener noreferrer">[ACM]</a></li>
+      <li>Masatoshi Uehara*, Masahiro Kato*, and Shota Yasui (*Equal contribution)<br><span class="publication-title">Off-Policy Evaluation and Learning for External Validity under a Covariate Shift</span><br><span class="meta">In the Advances in Neural Information Processing Systems (NeurIPS, Spotlight 3% 280/9054), 2020.</span> <a href="https://proceedings.neurips.cc/paper/2020/hash/0084ae4bc24c0795d1e6a4f58444d39b-Abstract.html" target="_blank" rel="noopener noreferrer">[NeurIPS]</a></li>
+      <li>Masahiro Kato*, Takeshi Teshima, and Junya Honda<br><span class="publication-title">Learning from Positive and Unlabeled Data with a Selection Bias</span><br><span class="meta">In the International Conference on Learning Representations (ICLR), 2019.</span> <a href="https://openreview.net/forum?id=rJzLciCqKm" target="_blank" rel="noopener noreferrer">[openreview]</a></li>
+    </ol>
+  </section>
+  <section class="section-page" aria-labelledby="journal-title">
+    <h2 id="journal-title" class="section-title">Journal Articles</h2>
+    <ol class="publication-list">
+      <li>Masahiro Kato and Akari Ohda<br><span class="publication-title">Asymptotically Unbiased Synthetic Control Methods by Density Matching</span><br><span class="meta"><i>Journal of Causal Inference.</i></span> <a href="https://arxiv.org/abs/2307.11127" target="_blank" rel="noopener noreferrer">[arXiv]</a></li>
+      <li>Masahiro Kato and Kaito Ariu<br><span class="publication-title">The Role of Contextual Information in Best Arm Identification</span><br><span class="meta"><i>Journal of Machine Learning Research (JMLR).</i></span> <a href="https://arxiv.org/abs/2106.14077" target="_blank" rel="noopener noreferrer">[arXiv]</a></li>
+      <li>Junpei Komiyama, Kaito Ariu, Masahiro Kato, and Chao Qin<br><span class="publication-title">Optimal Simple Regret in Bayesian Best Arm Identification</span><br><span class="meta"><i>Mathematics of Operations Research.</i></span></li>
+      <li>Masahiro Kato and Shinji Ito<br><span class="publication-title">Best-of-Both-Worlds Linear Contextual Bandits</span><br><span class="meta"><i>Transactions on Machine Learning Research.</i></span> <a href="https://openreview.net/forum?id=aIG2RAtNuX" target="_blank" rel="noopener noreferrer">[openreview]</a></li>
+    </ol>
+  </section>
+  <section class="section-page" aria-labelledby="domestic-conference-title">
+    <h2 id="domestic-conference-title" class="section-title">Domestic Conference Proceedings</h2>
+    <ol class="publication-list">
+      <li>Masahiro Kato<br><span class="publication-title">Conformal Predictive Portfolio Selection</span><br><span class="meta">JAFEE 2024 Winter Conference.</span> <a href="https://arxiv.org/abs/2410.16333" target="_blank" rel="noopener noreferrer">[arXiv]</a></li>
+      <li>椎名唯圭，加藤真大，井口亮<br><span class="publication-title">独立成分分析とFisherの線形判別による内閣府景気ウォッチャー調査データの分析</span><br><span class="meta">言語処理学会 第31回年次大会.</span> <a href="https://www.anlp.jp/proceedings/annual_meeting/2025/pdf_dir/E6-5.pdf" target="_blank" rel="noopener noreferrer">[paper]</a></li>
+      <li>加藤真大，浦川通，田口雄哉，新妻巧朗，田森秀明，羽根田賢和，坂口慶祐，持橋大地<br><span class="publication-title">線形判別分析のPU学習による朝日歌壇短歌の分析</span><br><span class="meta">言語処理学会 第31回年次大会.</span> <a href="https://www.anlp.jp/proceedings/annual_meeting/2025/pdf_dir/E4-1.pdf" target="_blank" rel="noopener noreferrer">[paper]</a></li>
+      <li>加藤真大，浦川通，田口雄哉，新妻巧朗，田森秀明，羽根田賢和，持橋大地<br><span class="publication-title">文埋め込みに基づく朝日歌壇短歌の分析</span></li>
+      <li>井口亮，加藤真大，貝淵響，野田俊也，今泉允聡<br><span class="publication-title">密度比マッチングと勾配コミュニケーションによる異質性を伴う連合学習</span><br><span class="meta">第32回 人工知能学会 金融情報学研究会（SIG-FIN）.</span> <a href="https://www.jstage.jst.go.jp/article/jsaisigtwo/2023/FIN-032/2023_80/_article/-char/ja" target="_blank" rel="noopener noreferrer">[paper]</a></li>
+      <li>馬場健太郎，加藤真大，今井岳<br><span class="publication-title">二重PU学習による潜在的顧客の特定</span><br><span class="meta">第32回 人工知能学会 金融情報学研究会（SIG-FIN）.</span> <a href="https://www.jstage.jst.go.jp/article/jsaisigtwo/2023/FIN-032/2023_96/_article/-char/ja" target="_blank" rel="noopener noreferrer">[paper]</a></li>
+      <li>加藤真大，貝淵響<br><span class="publication-title">ベイジアン予測統合に基づくポートフォリオ選択</span><br><span class="meta">第32回 人工知能学会 金融情報学研究会（SIG-FIN）.</span> <a href="https://www.jstage.jst.go.jp/article/jsaisigtwo/2023/FIN-032/2023_102/_article/-char/ja" target="_blank" rel="noopener noreferrer">[paper]</a></li>
+    </ol>
+  </section>
+  <section class="section-page" aria-labelledby="workshop-title">
+    <h2 id="workshop-title" class="section-title">Workshop Presentations</h2>
+    <ol class="publication-list">
+      <li>Akira Fukuda, Masahiro Kato, Kenichiro McAlinn, and Kosaku Takanashi<br><span class="publication-title">Bayesian Predictive Synthetic Control Methods</span><br><span class="meta">In ICML 2023 Workshop on Counterfactuals in Minds and Machines.</span> <a href="https://drive.google.com/file/d/1veWTQTuWTx2gAMyh7VSZnenxsVqs1nla/view" target="_blank" rel="noopener noreferrer">[Google Drive]</a></li>
+      <li>Masahiro Kato, Masaaki Imaizumi, Takuya Ishihara, and Toru Kitagawa<br><span class="publication-title">Fixed-Budget Hypothesis Best Arm Identification: On the Information Loss in Experimental Design</span><br><span class="meta">In ICML 2023 Workshop on New Frontiers in Learning, Control, and Dynamical Systems.</span> <a href="https://openreview.net/forum?id=YW759zSpKA" target="_blank" rel="noopener noreferrer">[openreview]</a></li>
+      <li>Masahiro Kato<br><span class="publication-title">Best Arm Identification with a Fixed Budget under a Small Gap</span><br><span class="meta">Allied Social Sciences Association (ASSA) 2023 Annual Meeting.</span> <a href="https://speakerdeck.com/masakat0/best-arm-identification-with-a-fixed-budget-under-a-small-gap-ba76b54e-aa94-4d42-9968-21c2bb871556" target="_blank" rel="noopener noreferrer">[slide]</a></li>
+      <li>Masahiro Kato, Masaaki Imaizumi, Takuya Ishihara, and Toru Kitagawa<br><span class="publication-title">Semiparametric Best Arm Identification with Contextual Information</span><br><span class="meta">In IBIS 2022.</span> <span class="link-list"><a href="https://arxiv.org/abs/2209.07330" target="_blank" rel="noopener noreferrer">[arXiv]</a><a href="https://masakat0.github.io/materials/poster/IBIS.pdf" target="_blank" rel="noopener noreferrer">[poster]</a></span></li>
+      <li>加藤真大<br><span class="publication-title">経済学と機械学習：因果推論と密度比推定を中心に</span><br><span class="meta">統計・機械学習若手シンポジウム 2022.</span> <a href="https://speakerdeck.com/masakat0/jing-ji-xue-toji-jie-xue-xi-yin-guo-tui-lun-tomi-du-bi-tui-ding-wozhong-xin-ni" target="_blank" rel="noopener noreferrer">[slide]</a></li>
+      <li>Masahiro Kato<br><span class="publication-title">Recent Findings on Density-Ratio Approaches in Machine Learning</span><br><span class="meta">Workshop on Functional Inference and Machine Intelligence (FIMI) 2022.</span> <a href="https://speakerdeck.com/masakat0/synthetic-control-method-he-cheng-kontororufa-1" target="_blank" rel="noopener noreferrer">[slide]</a></li>
+      <li>Masahiro Kato, Masaaki Imaizumi, Kenichiro McAlinn, Shota Yasui, and Haruo Kakehi<br><span class="publication-title">Learning Causal Relationships from Conditional Moment Conditions by Importance Weighting</span><br><span class="meta">In NeurIPS 2021 Workshop on Machine Learning meets Econometrics.</span> <a href="https://arxiv.org/abs/2108.01312" target="_blank" rel="noopener noreferrer">[arXiv]</a></li>
+      <li>Masahiro Kato, Kei Nakagawa, Kenshi Abe, and Tetsuro Morimura<br><span class="publication-title">Direct Expected Quadratic Utility Maximization for Mean-Variance Controlled Reinforcement Learning</span><br><span class="meta">In NeurIPS 2021 Workshop on Deep Reinforcement Learning.</span> <a href="https://arxiv.org/abs/2010.01404" target="_blank" rel="noopener noreferrer">[arXiv]</a></li>
+      <li>加藤真大<br><span class="publication-title">効率的な因果推論と意思決定のための実験計画において異質性が果たす役割</span><br><span class="meta">統計関連学会連合大会 2021.</span> <a href="https://speakerdeck.com/masakat0/tong-ji-guan-lian-xue-hui-lian-he-da-hui-2021" target="_blank" rel="noopener noreferrer">[slide]</a></li>
+      <li>Masahiro Kato, Shota Yasui, and Kenichiro McAlinn<br><span class="publication-title">The Adaptive Doubly Robust Estimator for Policy Evaluation in Adaptive Experiments</span><br><span class="meta">In ICML 2021 Workshop on The Neglected Assumptions In Causal Inference.</span> <a href="https://arxiv.org/abs/2010.03792" target="_blank" rel="noopener noreferrer">[arXiv]</a></li>
+      <li>Masahiro Kato, Takuya Ishihara, Junya Honda, and Yusuke Narita<br><span class="publication-title">Adaptive Experimental Design for Efficient Treatment Effect Estimation</span><br><span class="meta">In NeurIPS 2020 Workshop on Causal Discovery and Causality-Inspired Machine Learning.</span></li>
+      <li>加藤真大<br><span class="publication-title">平均処置効果の推定のための適応的実験計画</span><br><span class="meta">慶應計量経済学ワークショップ 2020.</span> <a href="https://speakerdeck.com/masakat0/27" target="_blank" rel="noopener noreferrer">[slide]</a></li>
+    </ol>
+  </section>
+  <section class="section-page" aria-labelledby="other-title">
+    <h2 id="other-title" class="section-title">Other</h2>
+    <ol class="publication-list">
+      <li>Masahiro Kato, Kei Nakagawa, Kenshi Abe, Tetsuro Morimura, and Kentaro Baba<br><span class="publication-title">Direct Expected Quadratic Utility Maximization for Mean-Variance Controlled Reinforcement Learning</span><br><span class="meta">Accepted to the IEEE Symposium on Computational Intelligence for Financial Engineering and Economics (CIFEr), without publication in proceedings.</span> <a href="https://arxiv.org/abs/2010.01404" target="_blank" rel="noopener noreferrer">[arXiv]</a></li>
+      <li>Masahiro Kato<br><span class="publication-title">A Note on Doubly Robust Estimator in Regression Discontinuity Designs</span><br><span class="meta">Technical note.</span> <a href="https://arxiv.org/abs/2411.07978" target="_blank" rel="noopener noreferrer">[arXiv]</a></li>
+    </ol>
+    <p class="publication-note">* denotes lead or co-lead author.</p>
+  </section>
+</main>
 </body>
-
 </html>
