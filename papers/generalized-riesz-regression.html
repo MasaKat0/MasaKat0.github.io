@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Generalized Riesz Regression - Masahiro Kato</title>
+  <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-group">
+      <a href="../index.html">Home</a>
+      <a href="../research.html">Research</a>
+      <a href="../projects.html">Projects</a>
+      <a href="../papers.html" aria-current="page">Papers</a>
+      <a href="../book.html">Books</a>
+      <a href="https://www.mkato.jp/" target="_blank" rel="noopener noreferrer">日本語</a>
+    </div>
+    <div class="nav-group">
+      <a href="https://www.linkedin.com/in/masahiro-kat0/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/MasaKat0" target="_blank" rel="noopener noreferrer">Github</a>
+      <a href="https://speakerdeck.com/masakat0" target="_blank" rel="noopener noreferrer">SpeakerDeck</a>
+      <a href="https://www.instagram.com/mkat0/?hl=ja" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://twitter.com/masakat0" target="_blank" rel="noopener noreferrer">Twitter</a>
+      <a href="../materials/CurriculumVitae.pdf" target="_blank" rel="noopener">CV</a>
+    </div>
+  </nav>
+</header>
+<main>
+  <p class="breadcrumb"><a href="../papers.html">Papers</a> &rsaquo; Generalized Riesz Regression</p>
+  <h1 class="page-title">A Unified Framework for Debiased Machine Learning: Riesz Representer Fitting under Bregman Divergence</h1>
+  <section class="section-page paper-head">
+    <p class="paper-authors">Masahiro Kato</p>
+    <p class="paper-venue">Preprint, 2026.</p>
+    <p class="link-list"><a href="https://arxiv.org/abs/2601.07752" target="_blank" rel="noopener noreferrer">[arXiv]</a><a href="https://github.com/MasaKat0/genriesz" target="_blank" rel="noopener noreferrer">[genriesz on GitHub]</a><a href="https://genriesz.readthedocs.io/" target="_blank" rel="noopener noreferrer">[Docs]</a></p>
+    <ul class="tag-row"><li class="tag">debiased machine learning</li><li class="tag">Riesz representer</li><li class="tag">Bregman divergence</li><li class="tag">covariate balancing</li></ul>
+    <p class="tldr"><span class="tldr-label">In one sentence.</span> Fit the Riesz representer by minimizing a Bregman divergence. Squared distance recovers Riesz regression, KL recovers tailored loss minimization, and suitable divergence/link pairs make covariate balancing and Neyman orthogonalization automatic.</p>
+  </section>
+  <section class="section-page prose">
+    <h2 class="section-title">The bias that debiased machine learning removes</h2>
+<p>When a causal or structural parameter is estimated by plugging in a flexible machine learning fit, the
+regularization that makes the fit possible also leaves a first-order bias in the target parameter. Debiased
+machine learning removes it with a Neyman-orthogonal score, whose correction term is built from the
+<em>Riesz representer</em> of the target functional — inverse propensity weights in the case of the average
+treatment effect, and its analogues for other functionals.</p>
+<p>Everything therefore rests on estimating that representer well. Several proposals exist — Riesz regression,
+tailored loss minimization, covariate balancing weights, density ratio fitting — and they have been developed
+largely in parallel, with separate motivations and separate analyses.</p>
+    <h2 class="section-title">Generalized Riesz regression</h2>
+<p>This paper estimates the representer by fitting a representer model under a Bregman divergence. The choice
+of divergence is what distinguishes the existing methods:</p>
+<ul>
+  <li><strong>Squared distance</strong> recovers Riesz regression.</li>
+  <li><strong>Kullback&ndash;Leibler divergence</strong> recovers tailored loss minimization.</li>
+  <li>Other members of the family give estimators that were not previously available.</li>
+</ul>
+<p>The framework also generalizes Bregman-divergence density ratio fitting from density ratios to Riesz
+representers, so density ratio estimation becomes a special case rather than an analogy.</p>
+    <h2 class="section-title">Two automatic properties</h2>
+<ul>
+  <li><strong>Automatic covariate balancing.</strong> For suitable pairs of divergence and model specification
+      (link function), the dual of the representer-fitting problem is a covariate balancing problem. Balance is
+      not imposed as a side constraint; it falls out of the fitting objective.</li>
+  <li><strong>Automatic Neyman orthogonalization.</strong> Under the same specifications, the sample average of
+      outcomes weighted by the estimated representer satisfies Neyman orthogonality <em>without</em> estimating
+      the regression function. This reduces the estimation error of the orthogonal score, and it clarifies a
+      concrete distinction between debiased machine learning and targeted maximum likelihood estimation.</li>
+</ul>
+<p>Convergence is analyzed for both reproducing kernel Hilbert space and neural network model classes.</p>
+    <h2 class="section-title">Software: genriesz</h2>
+<p>The framework is released as <a href="https://github.com/MasaKat0/genriesz" target="_blank" rel="noopener noreferrer">genriesz</a>,
+a Python package. The user specifies the target functional, the representer model, and the Bregman divergence;
+the package constructs the appropriate link function, performs cross-fitting, and returns estimates with
+inference. Supported targets include average treatment effects, treatment-specific means, and marginal
+(derivative) effects.</p>
+  </section>
+  <section class="section-page">
+    <h2 class="section-title">Related</h2>
+    <ul class="link-index"><li><a href="../projects/debiased-machine-learning.html">Debiased Machine Learning and Riesz Regression</a> <span class="meta">(project)</span></li><li><a href="../projects/density-ratio-estimation.html">Density Ratio Estimation, Weak Supervision, and Anomaly Detection</a> <span class="meta">(project)</span></li><li><a href="../papers/importance-weighting-moment-restrictions.html">Importance Weighting for Conditional Moment Restrictions</a> <span class="meta">(paper)</span></li><li><a href="../papers/puate.html">PUATE</a> <span class="meta">(paper)</span></li><li><a href="../papers/pu-learning-selection-bias.html">PU Learning with a Selection Bias</a> <span class="meta">(paper)</span></li></ul>
+    <p class="meta">See the <a href="../research.html">full publication list</a>.</p>
+  </section>
+</main>
+</body>
+</html>

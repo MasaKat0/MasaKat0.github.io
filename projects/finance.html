@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio Optimization and Financial Engineering - Masahiro Kato</title>
+  <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-group">
+      <a href="../index.html">Home</a>
+      <a href="../research.html">Research</a>
+      <a href="../projects.html" aria-current="page">Projects</a>
+      <a href="../papers.html">Papers</a>
+      <a href="../book.html">Books</a>
+      <a href="https://www.mkato.jp/" target="_blank" rel="noopener noreferrer">日本語</a>
+    </div>
+    <div class="nav-group">
+      <a href="https://www.linkedin.com/in/masahiro-kat0/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/MasaKat0" target="_blank" rel="noopener noreferrer">Github</a>
+      <a href="https://speakerdeck.com/masakat0" target="_blank" rel="noopener noreferrer">SpeakerDeck</a>
+      <a href="https://www.instagram.com/mkat0/?hl=ja" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://twitter.com/masakat0" target="_blank" rel="noopener noreferrer">Twitter</a>
+      <a href="../materials/CurriculumVitae.pdf" target="_blank" rel="noopener">CV</a>
+    </div>
+  </nav>
+</header>
+<main>
+  <p class="breadcrumb"><a href="../projects.html">Projects</a> &rsaquo; Portfolio Optimization and Financial Engineering</p>
+  <h1 class="page-title">Portfolio Optimization and Financial Engineering</h1>
+  <p class="lead">Bringing prediction uncertainty, rather than point forecasts, into investment decisions — and applying statistical machinery to problems in financial practice.</p>
+  <section class="section-page prose">
+    <ul class="tag-row"><li class="tag">portfolio selection</li><li class="tag">conformal prediction</li><li class="tag">reinforcement learning</li><li class="tag">financial engineering</li></ul>
+    <h2 class="section-title">The question</h2>
+<p>Portfolio construction consumes forecasts: expected returns, variances, quantiles. Those forecasts come from
+models, and the models are uncertain, but the allocation step usually treats them as if they were known. The
+work here asks how the uncertainty in a prediction should propagate into the decision it informs.</p>
+    <h2 class="section-title">Predictive uncertainty in allocation</h2>
+<ul>
+  <li><a href="../papers/conformal-predictive-portfolio-selection.html">Conformal Predictive Portfolio
+      Selection</a> forms conformal prediction intervals for future portfolio returns and selects the portfolio
+      from the intervals. Conformal prediction gives coverage without distributional assumptions, so the
+      framework accepts any predictor — AR models, random forests, neural networks — without changing the
+      selection step.</li>
+  <li>Bayesian portfolio optimization by predictive synthesis (IIAI-AAI 2024) combines several predictive
+      models rather than selecting one, propagating the disagreement between them into the allocation.</li>
+</ul>
+    <h2 class="section-title">Control of risk in sequential decisions</h2>
+<p>Direct expected quadratic utility maximization for mean-variance controlled reinforcement learning
+(<a href="https://arxiv.org/abs/2010.01404" target="_blank" rel="noopener noreferrer">arXiv:2010.01404</a>) formulates
+mean-variance control as direct utility maximization, avoiding the difficulties that variance penalties create
+for standard reinforcement learning objectives.</p>
+    <h2 class="section-title">Applied work</h2>
+<p>Other work in financial practice covers time series analysis of economic conditions — including analyses of
+the Cabinet Office <i>Economy Watchers Survey</i> using independent component analysis and linear discriminant
+analysis (IIAI-AAI 2024, CDEF 2025) — potential-customer identification from selectively labeled records, and
+audit sampling with statistical guarantees. Much of this is joint work carried out at Mizuho-DL Financial
+Technology.</p>
+  </section>
+  <section class="section-page">
+    <h2 class="section-title">Papers in this project</h2>
+    <ul class="link-index spaced"><li><a href="../papers/conformal-predictive-portfolio-selection.html">Conformal Predictive Portfolio Selection</a><br><span class="meta">Masahiro Kato &mdash; JAFEE 2024 Winter Conference.</span></li></ul>
+    <p class="meta">Each entry links to a short note; the <a href="../research.html">publication list</a> has the complete record.</p>
+  </section>
+  <section class="section-page">
+    <h2 class="section-title">Other projects</h2>
+    <ul class="link-index"><li><a href="../projects/ai-and-decision-making.html">AI, LLMs, and Economic Decision Making</a></li><li><a href="../projects/adaptive-experimental-design.html">Adaptive Experimental Design</a></li><li><a href="../projects/best-arm-identification.html">Best-Arm Identification and Treatment Choice</a></li><li><a href="../projects/debiased-machine-learning.html">Debiased Machine Learning and Riesz Regression</a></li><li><a href="../projects/causal-inference.html">Causal Inference and Off-Policy Evaluation</a></li><li><a href="../projects/density-ratio-estimation.html">Density Ratio Estimation, Weak Supervision, and Anomaly Detection</a></li></ul>
+  </section>
+</main>
+</body>
+</html>

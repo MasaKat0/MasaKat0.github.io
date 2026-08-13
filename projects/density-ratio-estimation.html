@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Density Ratio Estimation, Weak Supervision, and Anomaly Detection - Masahiro Kato</title>
+  <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-group">
+      <a href="../index.html">Home</a>
+      <a href="../research.html">Research</a>
+      <a href="../projects.html" aria-current="page">Projects</a>
+      <a href="../papers.html">Papers</a>
+      <a href="../book.html">Books</a>
+      <a href="https://www.mkato.jp/" target="_blank" rel="noopener noreferrer">日本語</a>
+    </div>
+    <div class="nav-group">
+      <a href="https://www.linkedin.com/in/masahiro-kat0/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/MasaKat0" target="_blank" rel="noopener noreferrer">Github</a>
+      <a href="https://speakerdeck.com/masakat0" target="_blank" rel="noopener noreferrer">SpeakerDeck</a>
+      <a href="https://www.instagram.com/mkat0/?hl=ja" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://twitter.com/masakat0" target="_blank" rel="noopener noreferrer">Twitter</a>
+      <a href="../materials/CurriculumVitae.pdf" target="_blank" rel="noopener">CV</a>
+    </div>
+  </nav>
+</header>
+<main>
+  <p class="breadcrumb"><a href="../projects.html">Projects</a> &rsaquo; Density Ratio Estimation, Weak Supervision, and Anomaly Detection</p>
+  <h1 class="page-title">Density Ratio Estimation, Weak Supervision, and Anomaly Detection</h1>
+  <p class="lead">One object — the ratio of two densities — underlies covariate shift correction, learning from positive and unlabeled data, and detecting anomalies without anomaly examples.</p>
+  <section class="section-page prose">
+    <ul class="tag-row"><li class="tag">density ratio estimation</li><li class="tag">PU learning</li><li class="tag">anomaly detection</li><li class="tag">Bregman divergence</li></ul>
+    <h2 class="section-title">The common object</h2>
+<p>Estimating two densities and dividing is a bad idea in high dimensions: the ratio is usually far better
+behaved than either density, and estimating it directly avoids solving a harder problem on the way to an easier
+one. Direct density ratio estimation is therefore the shared engine behind several problems that look
+unrelated at first — importance weighting under distribution shift, classification from partially labeled data,
+and anomaly detection framed as a comparison against a normal-data distribution.</p>
+    <h2 class="section-title">Making direct estimation work with deep models</h2>
+<p>The standard formulation minimizes a Bregman divergence between a model and the true ratio. With flexible
+models this fails in a specific way: <a href="../papers/nnbd-density-ratio-estimation.html">non-negative
+Bregman divergence minimization</a> (ICML 2021) identifies <em>train-loss hacking</em>, where the empirical
+objective can be driven down without learning the ratio, and proposes a non-negative correction with a
+generalization error bound and strong results on inlier-based outlier detection.</p>
+<p>Related work gives a unified view of probability divergences through maximum likelihood density ratio
+estimation (AISTATS 2023), bridging KL divergence and integral probability metrics.</p>
+    <h2 class="section-title">Weakly supervised learning</h2>
+<ul>
+  <li><a href="../papers/pu-learning-selection-bias.html">Learning from positive and unlabeled data with a
+      selection bias</a> (ICLR 2019) drops the usual assumption that labeled positives are representative of
+      unlabeled positives, shows the classifier is then only partially identified, and learns a score that
+      preserves the order of the class posterior.</li>
+  <li><a href="../papers/puate.html">PUATE</a> (NeurIPS 2025) carries the same observation scheme into causal
+      inference: efficient ATE estimation from treated and unlabeled units.</li>
+  <li>Double PU learning for potential-customer identification (CDEF 2025,
+      <a href="https://arxiv.org/abs/2506.00436" target="_blank" rel="noopener noreferrer">arXiv:2506.00436</a>)
+      applies the framework where the labeling process is selective by construction.</li>
+</ul>
+    <h2 class="section-title">Anomaly detection</h2>
+<p>Anomalies are characterized by how their distribution differs from that of normal data, which makes the
+density ratio a natural score when labeled anomalies are scarce or absent. Applied work in this direction
+includes audit sampling with statistical guarantees, where the question is not only which items look unusual
+but how much assurance a given sample provides.</p>
+  </section>
+  <section class="section-page">
+    <h2 class="section-title">Papers in this project</h2>
+    <ul class="link-index spaced"><li><a href="../papers/generalized-riesz-regression.html">A Unified Framework for Debiased Machine Learning: Riesz Representer Fitting under Bregman Divergence</a><br><span class="meta">Masahiro Kato &mdash; Preprint, 2026.</span></li><li><a href="../papers/puate.html">PUATE: Semiparametric Efficient Average Treatment Effect Estimation from Treated (Positive) and Unlabeled Units</a><br><span class="meta">Masahiro Kato, Fumiaki Kozai, and Ryo Inokuchi &mdash; Advances in Neural Information Processing Systems (NeurIPS), 2025.</span></li><li><a href="../papers/pu-learning-selection-bias.html">Learning from Positive and Unlabeled Data with a Selection Bias</a><br><span class="meta">Masahiro Kato, Takeshi Teshima, and Junya Honda &mdash; International Conference on Learning Representations (ICLR), 2019.</span></li><li><a href="../papers/nnbd-density-ratio-estimation.html">Non-negative Bregman Divergence Minimization for Deep Direct Density Ratio Estimation</a><br><span class="meta">Masahiro Kato and Takeshi Teshima &mdash; International Conference on Machine Learning (ICML), 2021.</span></li><li><a href="../papers/importance-weighting-moment-restrictions.html">Learning Causal Models from Conditional Moment Restrictions by Importance Weighting</a><br><span class="meta">Masahiro Kato, Masaaki Imaizumi, Kenichiro McAlinn, Shota Yasui, and Haruo Kakehi &mdash; International Conference on Learning Representations (ICLR), 2022. Spotlight (top 4%, 176/3391).</span></li><li><a href="../papers/off-policy-evaluation-external-validity.html">Off-Policy Evaluation and Learning for External Validity under a Covariate Shift</a><br><span class="meta">Masatoshi Uehara, Masahiro Kato, and Shota Yasui (equal contribution) &mdash; Advances in Neural Information Processing Systems (NeurIPS), 2020. Spotlight (top 3%, 280/9054).</span></li></ul>
+    <p class="meta">Each entry links to a short note; the <a href="../research.html">publication list</a> has the complete record.</p>
+  </section>
+  <section class="section-page">
+    <h2 class="section-title">Other projects</h2>
+    <ul class="link-index"><li><a href="../projects/ai-and-decision-making.html">AI, LLMs, and Economic Decision Making</a></li><li><a href="../projects/adaptive-experimental-design.html">Adaptive Experimental Design</a></li><li><a href="../projects/best-arm-identification.html">Best-Arm Identification and Treatment Choice</a></li><li><a href="../projects/debiased-machine-learning.html">Debiased Machine Learning and Riesz Regression</a></li><li><a href="../projects/causal-inference.html">Causal Inference and Off-Policy Evaluation</a></li><li><a href="../projects/finance.html">Portfolio Optimization and Financial Engineering</a></li></ul>
+  </section>
+</main>
+</body>
+</html>

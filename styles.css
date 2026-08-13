@@ -255,3 +255,174 @@ ol.publication-list li:last-child {
     font-size: 16px;
   }
 }
+
+/* ---------- project and paper pages ---------- */
+.lead {
+  max-width: 74ch;
+  margin: -14px 0 26px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--muted-color);
+}
+
+.breadcrumb {
+  margin: 0 0 10px;
+  font-size: 14px;
+  color: var(--muted-color);
+}
+
+.breadcrumb a {
+  color: var(--muted-color);
+}
+
+.entry-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 18px;
+}
+
+.entry {
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 20px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+.entry-title {
+  margin: 0 0 10px;
+  font-size: 19px;
+  line-height: 1.35;
+  font-weight: 700;
+}
+
+.entry-desc {
+  margin: 0 0 14px;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--muted-color);
+  flex: 1 1 auto;
+}
+
+.entry-meta {
+  margin: 12px 0 0;
+  font-size: 13px;
+  color: var(--muted-color);
+}
+
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tag {
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+  padding: 2px 10px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--muted-color);
+  background: var(--background-color);
+}
+
+.paper-head .tag-row {
+  margin-top: 14px;
+}
+
+.paper-authors {
+  margin: 0 0 4px;
+  font-size: 17px;
+}
+
+.paper-venue {
+  margin: 0 0 12px;
+  color: var(--muted-color);
+  font-size: 16px;
+}
+
+.tldr {
+  margin: 18px 0 0;
+  padding: 16px 18px;
+  border-left: 3px solid var(--link-color);
+  background: var(--background-color);
+  border-radius: 0 6px 6px 0;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.tldr-label {
+  font-weight: 700;
+}
+
+.prose .section-title {
+  margin-top: 30px;
+  font-size: 22px;
+}
+
+.prose .section-title:first-of-type,
+.prose .tag-row + .section-title {
+  margin-top: 0;
+}
+
+.prose p {
+  max-width: 74ch;
+  margin: 0 0 14px;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.prose ul,
+.prose ol {
+  max-width: 72ch;
+  margin: 0 0 14px;
+  padding-left: 1.5em;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.prose li {
+  margin-bottom: 8px;
+}
+
+.link-index {
+  margin: 0;
+  padding-left: 1.3em;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.link-index li {
+  margin-bottom: 6px;
+}
+
+.link-index.spaced li {
+  margin-bottom: 16px;
+}
+
+.note-tldr {
+  color: var(--text-color);
+  font-size: 16px;
+}
+
+.note-link {
+  font-weight: 700;
+}
+
+@media (max-width: 800px) {
+  .lead {
+    font-size: 16px;
+  }
+
+  .prose p,
+  .prose ul,
+  .prose ol,
+  .link-index,
+  .tldr {
+    font-size: 16px;
+  }
+}

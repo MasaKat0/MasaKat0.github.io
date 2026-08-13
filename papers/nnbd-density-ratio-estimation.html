@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Non-negative Bregman DRE - Masahiro Kato</title>
+  <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-group">
+      <a href="../index.html">Home</a>
+      <a href="../research.html">Research</a>
+      <a href="../projects.html">Projects</a>
+      <a href="../papers.html" aria-current="page">Papers</a>
+      <a href="../book.html">Books</a>
+      <a href="https://www.mkato.jp/" target="_blank" rel="noopener noreferrer">日本語</a>
+    </div>
+    <div class="nav-group">
+      <a href="https://www.linkedin.com/in/masahiro-kat0/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/MasaKat0" target="_blank" rel="noopener noreferrer">Github</a>
+      <a href="https://speakerdeck.com/masakat0" target="_blank" rel="noopener noreferrer">SpeakerDeck</a>
+      <a href="https://www.instagram.com/mkat0/?hl=ja" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://twitter.com/masakat0" target="_blank" rel="noopener noreferrer">Twitter</a>
+      <a href="../materials/CurriculumVitae.pdf" target="_blank" rel="noopener">CV</a>
+    </div>
+  </nav>
+</header>
+<main>
+  <p class="breadcrumb"><a href="../papers.html">Papers</a> &rsaquo; Non-negative Bregman DRE</p>
+  <h1 class="page-title">Non-negative Bregman Divergence Minimization for Deep Direct Density Ratio Estimation</h1>
+  <section class="section-page paper-head">
+    <p class="paper-authors">Masahiro Kato and Takeshi Teshima</p>
+    <p class="paper-venue">International Conference on Machine Learning (ICML), 2021.</p>
+    <p class="link-list"><a href="https://proceedings.mlr.press/v139/kato21a" target="_blank" rel="noopener noreferrer">[PMLR]</a><a href="https://arxiv.org/abs/2006.06979" target="_blank" rel="noopener noreferrer">[arXiv]</a></p>
+    <ul class="tag-row"><li class="tag">density ratio estimation</li><li class="tag">Bregman divergence</li><li class="tag">overfitting</li><li class="tag">outlier detection</li></ul>
+    <p class="tldr"><span class="tldr-label">In one sentence.</span> Bregman-divergence density ratio estimation overfits badly with deep models because the empirical objective can be driven down without learning the ratio; a non-negative correction removes that failure mode, with a generalization error bound and gains in inlier-based outlier detection.</p>
+  </section>
+  <section class="section-page prose">
+    <h2 class="section-title">Train-loss hacking</h2>
+<p>Density ratio estimation underlies anomaly detection, domain adaptation, and the weighting used in causal
+inference. The dominant approach minimizes a Bregman divergence between a model and the true ratio, which works
+well for restricted model classes.</p>
+<p>With a highly flexible model such as a deep network, it fails in a specific way the paper calls
+<strong>train-loss hacking</strong>: a characteristic of the empirical Bregman divergence estimator allows the
+training objective to be pushed arbitrarily low by exploiting the finite sample rather than by fitting the
+ratio. The result is overfitting that the training loss does not reveal.</p>
+    <h2 class="section-title">The correction</h2>
+<p>The paper proposes a non-negative correction to the empirical Bregman divergence estimator that removes the
+region in which the objective can be exploited. The soundness of the correction is supported by a
+generalization error bound, and experiments show favourable performance on inlier-based outlier detection.</p>
+<p>The construction is in the same spirit as non-negative risk correction in PU learning: the fix is to respect
+a constraint that the population objective satisfies but the empirical one does not.</p>
+  </section>
+  <section class="section-page">
+    <h2 class="section-title">Related</h2>
+    <ul class="link-index"><li><a href="../projects/density-ratio-estimation.html">Density Ratio Estimation, Weak Supervision, and Anomaly Detection</a> <span class="meta">(project)</span></li><li><a href="../papers/generalized-riesz-regression.html">Generalized Riesz Regression</a> <span class="meta">(paper)</span></li><li><a href="../papers/puate.html">PUATE</a> <span class="meta">(paper)</span></li><li><a href="../papers/pu-learning-selection-bias.html">PU Learning with a Selection Bias</a> <span class="meta">(paper)</span></li></ul>
+    <p class="meta">See the <a href="../research.html">full publication list</a>.</p>
+  </section>
+</main>
+</body>
+</html>

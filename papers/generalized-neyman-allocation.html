@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Generalized Neyman Allocation - Masahiro Kato</title>
+  <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-group">
+      <a href="../index.html">Home</a>
+      <a href="../research.html">Research</a>
+      <a href="../projects.html">Projects</a>
+      <a href="../papers.html" aria-current="page">Papers</a>
+      <a href="../book.html">Books</a>
+      <a href="https://www.mkato.jp/" target="_blank" rel="noopener noreferrer">日本語</a>
+    </div>
+    <div class="nav-group">
+      <a href="https://www.linkedin.com/in/masahiro-kat0/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/MasaKat0" target="_blank" rel="noopener noreferrer">Github</a>
+      <a href="https://speakerdeck.com/masakat0" target="_blank" rel="noopener noreferrer">SpeakerDeck</a>
+      <a href="https://www.instagram.com/mkat0/?hl=ja" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://twitter.com/masakat0" target="_blank" rel="noopener noreferrer">Twitter</a>
+      <a href="../materials/CurriculumVitae.pdf" target="_blank" rel="noopener">CV</a>
+    </div>
+  </nav>
+</header>
+<main>
+  <p class="breadcrumb"><a href="../papers.html">Papers</a> &rsaquo; Generalized Neyman Allocation</p>
+  <h1 class="page-title">Adaptive Generalized Neyman Allocation: Local Asymptotic Minimax Optimal Best Arm Identification</h1>
+  <section class="section-page paper-head">
+    <p class="paper-authors">Masahiro Kato</p>
+    <p class="paper-venue">Working paper.</p>
+    <p class="link-list"><a href="https://arxiv.org/abs/2405.19317" target="_blank" rel="noopener noreferrer">[arXiv]</a></p>
+    <ul class="tag-row"><li class="tag">best-arm identification</li><li class="tag">fixed budget</li><li class="tag">Neyman allocation</li><li class="tag">minimax optimality</li></ul>
+    <p class="tldr"><span class="tldr-label">In one sentence.</span> In the small-gap regime, the Generalized Neyman Allocation attains the worst-case lower bound on the probability of misidentification exactly, constant terms included.</p>
+  </section>
+  <section class="section-page prose">
+    <h2 class="section-title">The open problem</h2>
+<p>For fixed-budget best-arm identification, worst-case upper and lower bounds on the probability of
+misidentifying the best arm have not matched. Whether an asymptotically minimax optimal algorithm exists has
+been a long-standing open question in the bandit literature and in the econometric treatment-choice literature
+that shares the same structure.</p>
+    <h2 class="section-title">Result</h2>
+<p>This paper proposes the <strong>Generalized Neyman Allocation (GNA)</strong> and shows that its worst-case
+upper bound aligns with the worst-case lower bound in the <em>small-gap regime</em>, where the difference
+between the expected outcomes of the best and the suboptimal arms is small. Within that regime, the bounds are
+tight and match exactly, including constant terms.</p>
+<p>GNA generalizes the classical Neyman allocation for two-armed problems and refines earlier best-arm
+identification algorithms. Restricting attention to the small-gap regime is what makes the matching possible:
+it is the regime in which the identification problem is genuinely hard, and it is also the regime that matters
+in practice, since large gaps are resolved by almost any reasonable allocation.</p>
+  </section>
+  <section class="section-page">
+    <h2 class="section-title">Related</h2>
+    <ul class="link-index"><li><a href="../projects/best-arm-identification.html">Best-Arm Identification and Treatment Choice</a> <span class="meta">(project)</span></li><li><a href="../projects/adaptive-experimental-design.html">Adaptive Experimental Design</a> <span class="meta">(project)</span></li><li><a href="../papers/adaptive-experimental-design-policy-learning.html">Adaptive Sampling-Policy Learning (PLAS)</a> <span class="meta">(paper)</span></li><li><a href="../papers/minimax-bayes-best-arm-identification.html">Minimax and Bayes Optimal BAI</a> <span class="meta">(paper)</span></li><li><a href="../papers/contextual-best-arm-identification.html">Contextual Best Arm Identification</a> <span class="meta">(paper)</span></li></ul>
+    <p class="meta">See the <a href="../research.html">full publication list</a>.</p>
+  </section>
+</main>
+</body>
+</html>

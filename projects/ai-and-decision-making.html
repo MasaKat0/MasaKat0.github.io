@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI, LLMs, and Economic Decision Making - Masahiro Kato</title>
+  <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-group">
+      <a href="../index.html">Home</a>
+      <a href="../research.html">Research</a>
+      <a href="../projects.html" aria-current="page">Projects</a>
+      <a href="../papers.html">Papers</a>
+      <a href="../book.html">Books</a>
+      <a href="https://www.mkato.jp/" target="_blank" rel="noopener noreferrer">日本語</a>
+    </div>
+    <div class="nav-group">
+      <a href="https://www.linkedin.com/in/masahiro-kat0/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/MasaKat0" target="_blank" rel="noopener noreferrer">Github</a>
+      <a href="https://speakerdeck.com/masakat0" target="_blank" rel="noopener noreferrer">SpeakerDeck</a>
+      <a href="https://www.instagram.com/mkat0/?hl=ja" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://twitter.com/masakat0" target="_blank" rel="noopener noreferrer">Twitter</a>
+      <a href="../materials/CurriculumVitae.pdf" target="_blank" rel="noopener">CV</a>
+    </div>
+  </nav>
+</header>
+<main>
+  <p class="breadcrumb"><a href="../projects.html">Projects</a> &rsaquo; AI, LLMs, and Economic Decision Making</p>
+  <h1 class="page-title">AI, LLMs, and Economic Decision Making</h1>
+  <p class="lead">Making language-model output usable as economic analysis: every number traceable to a model, every claim traceable to a source.</p>
+  <section class="section-page prose">
+    <ul class="tag-row"><li class="tag">LLM agents</li><li class="tag">RAG</li><li class="tag">knowledge graphs</li><li class="tag">AI-ready data</li></ul>
+    <h2 class="section-title">The question</h2>
+<p>A language model can produce an economic narrative in seconds. Whether that narrative can be
+<em>used</em> — cited in a report, defended in a committee, audited afterwards — is a different question, and
+it is the one this project works on.</p>
+<p>An economist's claim carries an implicit chain: this number came from this series, transformed this way, fed
+into this model, under these assumptions. Free-form generation breaks that chain. The aim here is to rebuild
+it inside an agentic system, so that fluency and accountability are not traded off against each other.</p>
+    <h2 class="section-title">Model-grounded analysis</h2>
+<p>The <a href="../papers/ai-economist-agent.html">AI economist agent</a> keeps economic data and theory in a
+knowledge graph and uses LLM agents to plan an analysis, retrieve evidence, choose a model, compute, and write.
+The design constraint that does the work is simple: quantitative claims are never produced by the decoder. They
+come from explicit model-based computation, and the report text is linked back to the evidence and the
+computation behind it.</p>
+<p>The framework has been evaluated on economist report generation for U.S. inflation persistence and Federal
+Reserve policy, and on bank stress-test narrative generation for commercial real estate refinancing stress.</p>
+    <h2 class="section-title">Knowledge infrastructure for AI</h2>
+<p>A second strand asks what it takes for documents, data, and algorithms to be <em>AI-ready</em>: organized so
+that a model can retrieve, cite, and reuse them reliably rather than paraphrase them. Ongoing work measures how
+the way an algorithm is written down affects the accuracy with which a language model implements it — a
+question that matters for any organization planning to put its internal methodology in front of an LLM.</p>
+    <h2 class="section-title">Open directions</h2>
+<ul>
+  <li>Evaluation criteria for grounded economic narratives beyond text quality: coverage, traceability, and
+      robustness to data revisions.</li>
+  <li>How model selection should be delegated to an agent, and when it should not be.</li>
+  <li>Representations of economic theory that are simultaneously machine-retrievable and faithful.</li>
+</ul>
+  </section>
+  <section class="section-page">
+    <h2 class="section-title">Papers in this project</h2>
+    <ul class="link-index spaced"><li><a href="../papers/ai-economist-agent.html">AI Economist Agent: An Agentic Framework for Model-Grounded Economic Analysis with RAG, Knowledge Graphs, and Large Language Models</a><br><span class="meta">Masahiro Kato &mdash; Preprint, 2026.</span></li></ul>
+    <p class="meta">Each entry links to a short note; the <a href="../research.html">publication list</a> has the complete record.</p>
+  </section>
+  <section class="section-page">
+    <h2 class="section-title">Other projects</h2>
+    <ul class="link-index"><li><a href="../projects/adaptive-experimental-design.html">Adaptive Experimental Design</a></li><li><a href="../projects/best-arm-identification.html">Best-Arm Identification and Treatment Choice</a></li><li><a href="../projects/debiased-machine-learning.html">Debiased Machine Learning and Riesz Regression</a></li><li><a href="../projects/causal-inference.html">Causal Inference and Off-Policy Evaluation</a></li><li><a href="../projects/density-ratio-estimation.html">Density Ratio Estimation, Weak Supervision, and Anomaly Detection</a></li><li><a href="../projects/finance.html">Portfolio Optimization and Financial Engineering</a></li></ul>
+  </section>
+</main>
+</body>
+</html>

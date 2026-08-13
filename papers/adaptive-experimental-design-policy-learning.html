@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adaptive Sampling-Policy Learning (PLAS) - Masahiro Kato</title>
+  <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-group">
+      <a href="../index.html">Home</a>
+      <a href="../research.html">Research</a>
+      <a href="../projects.html">Projects</a>
+      <a href="../papers.html" aria-current="page">Papers</a>
+      <a href="../book.html">Books</a>
+      <a href="https://www.mkato.jp/" target="_blank" rel="noopener noreferrer">日本語</a>
+    </div>
+    <div class="nav-group">
+      <a href="https://www.linkedin.com/in/masahiro-kat0/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/MasaKat0" target="_blank" rel="noopener noreferrer">Github</a>
+      <a href="https://speakerdeck.com/masakat0" target="_blank" rel="noopener noreferrer">SpeakerDeck</a>
+      <a href="https://www.instagram.com/mkat0/?hl=ja" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://twitter.com/masakat0" target="_blank" rel="noopener noreferrer">Twitter</a>
+      <a href="../materials/CurriculumVitae.pdf" target="_blank" rel="noopener">CV</a>
+    </div>
+  </nav>
+</header>
+<main>
+  <p class="breadcrumb"><a href="../papers.html">Papers</a> &rsaquo; Adaptive Sampling-Policy Learning (PLAS)</p>
+  <h1 class="page-title">Adaptive Experimental Design for Policy Learning</h1>
+  <section class="section-page paper-head">
+    <p class="paper-authors">Masahiro Kato, Kyohei Okumura, Takuya Ishihara, and Toru Kitagawa</p>
+    <p class="paper-venue">Working paper.</p>
+    <p class="link-list"><a href="https://arxiv.org/abs/2401.03756" target="_blank" rel="noopener noreferrer">[arXiv]</a></p>
+    <ul class="tag-row"><li class="tag">policy learning</li><li class="tag">contextual best-arm identification</li><li class="tag">simple regret</li><li class="tag">minimax rate</li></ul>
+    <p class="tldr"><span class="tldr-label">In one sentence.</span> When the deliverable of an experiment is a policy rather than a single recommended arm, the natural criterion is worst-case expected simple regret; the proposed PLAS strategy is minimax rate-optimal for it.</p>
+  </section>
+  <section class="section-page prose">
+    <h2 class="section-title">From best arm to best policy</h2>
+<p>Classical best-arm identification asks which single treatment is best on average. Many decisions are not of
+that form: the best treatment depends on the context, and what the decision-maker wants out of the experiment
+is a <em>policy</em> — a function mapping observed covariates to a recommended arm.</p>
+<p>This paper studies the contextual best-arm identification problem in that light. During the experiment the
+decision-maker assigns arms to units; at the end, the decision-maker outputs a policy. Performance is measured
+by worst-case expected regret: the gap between the expected outcome of an optimal policy and that of the
+recommended one.</p>
+    <h2 class="section-title">Results</h2>
+<ul>
+  <li>A lower bound for the expected simple regret in this setting.</li>
+  <li><strong>Adaptive Sampling-Policy Learning (PLAS)</strong>, a strategy that interleaves adaptive sampling with
+      policy learning.</li>
+  <li>PLAS is minimax rate-optimal: the leading factor of its regret upper bound matches the lower bound as the
+      number of experimental units grows.</li>
+</ul>
+    <h2 class="section-title">Why it matters</h2>
+<p>Experiments that are run to inform targeting decisions — who should receive a subsidy, which users should see
+which intervention — are evaluated on the quality of the resulting rule, not on the precision of an average
+effect. Designing the experiment against that criterion, rather than against estimation variance, changes what
+the optimal allocation looks like.</p>
+  </section>
+  <section class="section-page">
+    <h2 class="section-title">Related</h2>
+    <ul class="link-index"><li><a href="../projects/adaptive-experimental-design.html">Adaptive Experimental Design</a> <span class="meta">(project)</span></li><li><a href="../projects/best-arm-identification.html">Best-Arm Identification and Treatment Choice</a> <span class="meta">(project)</span></li><li><a href="../projects/causal-inference.html">Causal Inference and Off-Policy Evaluation</a> <span class="meta">(project)</span></li><li><a href="../papers/active-adaptive-experimental-design.html">Active Adaptive Experimental Design</a> <span class="meta">(paper)</span></li><li><a href="../papers/generalized-neyman-allocation.html">Generalized Neyman Allocation</a> <span class="meta">(paper)</span></li><li><a href="../papers/minimax-bayes-best-arm-identification.html">Minimax and Bayes Optimal BAI</a> <span class="meta">(paper)</span></li></ul>
+    <p class="meta">See the <a href="../research.html">full publication list</a>.</p>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects - Masahiro Kato</title>
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-group">
+      <a href="index.html">Home</a>
+      <a href="research.html">Research</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="papers.html">Papers</a>
+      <a href="book.html">Books</a>
+      <a href="https://www.mkato.jp/" target="_blank" rel="noopener noreferrer">日本語</a>
+    </div>
+    <div class="nav-group">
+      <a href="https://www.linkedin.com/in/masahiro-kat0/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/MasaKat0" target="_blank" rel="noopener noreferrer">Github</a>
+      <a href="https://speakerdeck.com/masakat0" target="_blank" rel="noopener noreferrer">SpeakerDeck</a>
+      <a href="https://www.instagram.com/mkat0/?hl=ja" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://twitter.com/masakat0" target="_blank" rel="noopener noreferrer">Twitter</a>
+      <a href="materials/CurriculumVitae.pdf" target="_blank" rel="noopener">CV</a>
+    </div>
+  </nav>
+</header>
+<main>
+  <h1 class="page-title">Projects</h1>
+  <p class="lead">Seven lines of work, each with its own page: what the question is, what has been settled, and what is still open. Papers are listed under the project they belong to.</p>
+  <section class="section-page">
+    <div class="entry-grid">
+      <article class="entry">
+        <h2 class="entry-title"><a href="projects/ai-and-decision-making.html">AI, LLMs, and Economic Decision Making</a></h2>
+        <p class="entry-desc">Making language-model output usable as economic analysis: every number traceable to a model, every claim traceable to a source.</p>
+        <ul class="tag-row"><li class="tag">LLM agents</li><li class="tag">RAG</li><li class="tag">knowledge graphs</li><li class="tag">AI-ready data</li></ul>
+        <p class="entry-meta">1 paper note</p>
+      </article>
+      <article class="entry">
+        <h2 class="entry-title"><a href="projects/adaptive-experimental-design.html">Adaptive Experimental Design</a></h2>
+        <p class="entry-desc">Designing experiments that use what they have already learned — to estimate an effect precisely, or to choose the right policy, with fewer units.</p>
+        <ul class="tag-row"><li class="tag">adaptive experiments</li><li class="tag">semiparametric efficiency</li><li class="tag">policy learning</li><li class="tag">ATE</li></ul>
+        <p class="entry-meta">3 paper notes</p>
+      </article>
+      <article class="entry">
+        <h2 class="entry-title"><a href="projects/best-arm-identification.html">Best-Arm Identification and Treatment Choice</a></h2>
+        <p class="entry-desc">Finding the best option under a fixed budget of trials — and pinning down the exact limits of how well that can be done.</p>
+        <ul class="tag-row"><li class="tag">best-arm identification</li><li class="tag">fixed budget</li><li class="tag">minimax optimality</li><li class="tag">bandits</li></ul>
+        <p class="entry-meta">4 paper notes</p>
+      </article>
+      <article class="entry">
+        <h2 class="entry-title"><a href="projects/debiased-machine-learning.html">Debiased Machine Learning and Riesz Regression</a></h2>
+        <p class="entry-desc">Machine learning estimates of causal and structural parameters are biased by their own regularization. This project is about the correction term — how to estimate it, and what estimating it well buys you.</p>
+        <ul class="tag-row"><li class="tag">debiased machine learning</li><li class="tag">Riesz representer</li><li class="tag">Neyman orthogonality</li><li class="tag">semiparametrics</li></ul>
+        <p class="entry-meta">2 paper notes</p>
+      </article>
+      <article class="entry">
+        <h2 class="entry-title"><a href="projects/causal-inference.html">Causal Inference and Off-Policy Evaluation</a></h2>
+        <p class="entry-desc">Estimating what an intervention does — under missing treatment labels, distribution shift between the study and the target population, or a single treated unit.</p>
+        <ul class="tag-row"><li class="tag">causal inference</li><li class="tag">off-policy evaluation</li><li class="tag">external validity</li><li class="tag">synthetic control</li></ul>
+        <p class="entry-meta">6 paper notes</p>
+      </article>
+      <article class="entry">
+        <h2 class="entry-title"><a href="projects/density-ratio-estimation.html">Density Ratio Estimation, Weak Supervision, and Anomaly Detection</a></h2>
+        <p class="entry-desc">One object — the ratio of two densities — underlies covariate shift correction, learning from positive and unlabeled data, and detecting anomalies without anomaly examples.</p>
+        <ul class="tag-row"><li class="tag">density ratio estimation</li><li class="tag">PU learning</li><li class="tag">anomaly detection</li><li class="tag">Bregman divergence</li></ul>
+        <p class="entry-meta">6 paper notes</p>
+      </article>
+      <article class="entry">
+        <h2 class="entry-title"><a href="projects/finance.html">Portfolio Optimization and Financial Engineering</a></h2>
+        <p class="entry-desc">Bringing prediction uncertainty, rather than point forecasts, into investment decisions — and applying statistical machinery to problems in financial practice.</p>
+        <ul class="tag-row"><li class="tag">portfolio selection</li><li class="tag">conformal prediction</li><li class="tag">reinforcement learning</li><li class="tag">financial engineering</li></ul>
+        <p class="entry-meta">1 paper note</p>
+      </article>
+    </div>
+  </section>
+  <section class="section-page">
+    <h2 class="section-title">Software</h2>
+    <ul class="link-index spaced">
+      <li><a href="https://github.com/MasaKat0/genriesz" target="_blank" rel="noopener noreferrer">genriesz</a><br><span class="meta">Python package for generalized Riesz regression: debiased machine learning with a user-specified target functional, representer model, and Bregman divergence. <a href="https://genriesz.readthedocs.io/" target="_blank" rel="noopener noreferrer">Documentation</a>.</span></li>
+      <li><a href="https://github.com/MasaKat0" target="_blank" rel="noopener noreferrer">Other code and replication material</a><br><span class="meta">Implementations accompanying the papers above.</span></li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OPE and OPL under Covariate Shift - Masahiro Kato</title>
+  <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-group">
+      <a href="../index.html">Home</a>
+      <a href="../research.html">Research</a>
+      <a href="../projects.html">Projects</a>
+      <a href="../papers.html" aria-current="page">Papers</a>
+      <a href="../book.html">Books</a>
+      <a href="https://www.mkato.jp/" target="_blank" rel="noopener noreferrer">日本語</a>
+    </div>
+    <div class="nav-group">
+      <a href="https://www.linkedin.com/in/masahiro-kat0/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/MasaKat0" target="_blank" rel="noopener noreferrer">Github</a>
+      <a href="https://speakerdeck.com/masakat0" target="_blank" rel="noopener noreferrer">SpeakerDeck</a>
+      <a href="https://www.instagram.com/mkat0/?hl=ja" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://twitter.com/masakat0" target="_blank" rel="noopener noreferrer">Twitter</a>
+      <a href="../materials/CurriculumVitae.pdf" target="_blank" rel="noopener">CV</a>
+    </div>
+  </nav>
+</header>
+<main>
+  <p class="breadcrumb"><a href="../papers.html">Papers</a> &rsaquo; OPE and OPL under Covariate Shift</p>
+  <h1 class="page-title">Off-Policy Evaluation and Learning for External Validity under a Covariate Shift</h1>
+  <section class="section-page paper-head">
+    <p class="paper-authors">Masatoshi Uehara, Masahiro Kato, and Shota Yasui (equal contribution)</p>
+    <p class="paper-venue">Advances in Neural Information Processing Systems (NeurIPS), 2020. Spotlight (top 3%, 280/9054).</p>
+    <p class="link-list"><a href="https://proceedings.neurips.cc/paper/2020/hash/0084ae4bc24c0795d1e6a4f58444d39b-Abstract.html" target="_blank" rel="noopener noreferrer">[NeurIPS]</a><a href="https://arxiv.org/abs/2002.11642" target="_blank" rel="noopener noreferrer">[arXiv]</a></p>
+    <ul class="tag-row"><li class="tag">off-policy evaluation</li><li class="tag">covariate shift</li><li class="tag">external validity</li><li class="tag">doubly robust</li></ul>
+    <p class="tldr"><span class="tldr-label">In one sentence.</span> Off-policy evaluation and learning when the population you will deploy on differs from the population that generated the logs: the paper derives the efficiency bound under covariate shift and gives doubly robust, efficient estimators.</p>
+  </section>
+  <section class="section-page prose">
+    <h2 class="section-title">The external validity gap</h2>
+<p>Off-policy evaluation estimates the expected reward of a new policy from data logged under a different
+policy, and off-policy learning searches for the policy that maximizes it. Both standardly assume that the
+covariate distribution of the historical data matches that of the population where the new policy will run.</p>
+<p>That assumption is frequently false — the logs come from last quarter's users, or from one market, and the
+policy is meant for another. This is a covariate shift, and it is exactly the external validity problem in
+econometrics stated in a bandit vocabulary.</p>
+    <h2 class="section-title">Contributions</h2>
+<ul>
+  <li>The efficiency bound for off-policy evaluation under a covariate shift.</li>
+  <li>Doubly robust and efficient estimators for both evaluation and learning, built from a nonparametric
+      estimator of the density ratio between the historical and evaluation covariate distributions.</li>
+  <li>A comparison of alternative estimators and their theoretical properties, with experiments confirming the
+      proposed ones.</li>
+</ul>
+  </section>
+  <section class="section-page">
+    <h2 class="section-title">Related</h2>
+    <ul class="link-index"><li><a href="../projects/causal-inference.html">Causal Inference and Off-Policy Evaluation</a> <span class="meta">(project)</span></li><li><a href="../projects/density-ratio-estimation.html">Density Ratio Estimation, Weak Supervision, and Anomaly Detection</a> <span class="meta">(project)</span></li><li><a href="../papers/active-adaptive-experimental-design.html">Active Adaptive Experimental Design</a> <span class="meta">(paper)</span></li><li><a href="../papers/adaptive-experimental-design-policy-learning.html">Adaptive Sampling-Policy Learning (PLAS)</a> <span class="meta">(paper)</span></li><li><a href="../papers/puate.html">PUATE</a> <span class="meta">(paper)</span></li></ul>
+    <p class="meta">See the <a href="../research.html">full publication list</a>.</p>
+  </section>
+</main>
+</body>
+</html>

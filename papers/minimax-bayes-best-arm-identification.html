@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Minimax and Bayes Optimal BAI - Masahiro Kato</title>
+  <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-group">
+      <a href="../index.html">Home</a>
+      <a href="../research.html">Research</a>
+      <a href="../projects.html">Projects</a>
+      <a href="../papers.html" aria-current="page">Papers</a>
+      <a href="../book.html">Books</a>
+      <a href="https://www.mkato.jp/" target="_blank" rel="noopener noreferrer">日本語</a>
+    </div>
+    <div class="nav-group">
+      <a href="https://www.linkedin.com/in/masahiro-kat0/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/MasaKat0" target="_blank" rel="noopener noreferrer">Github</a>
+      <a href="https://speakerdeck.com/masakat0" target="_blank" rel="noopener noreferrer">SpeakerDeck</a>
+      <a href="https://www.instagram.com/mkat0/?hl=ja" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://twitter.com/masakat0" target="_blank" rel="noopener noreferrer">Twitter</a>
+      <a href="../materials/CurriculumVitae.pdf" target="_blank" rel="noopener">CV</a>
+    </div>
+  </nav>
+</header>
+<main>
+  <p class="breadcrumb"><a href="../papers.html">Papers</a> &rsaquo; Minimax and Bayes Optimal BAI</p>
+  <h1 class="page-title">Minimax and Bayes Optimal Best-Arm Identification</h1>
+  <section class="section-page paper-head">
+    <p class="paper-authors">Masahiro Kato</p>
+    <p class="paper-venue">Working paper.</p>
+    <p class="link-list"><a href="https://arxiv.org/abs/2506.24007" target="_blank" rel="noopener noreferrer">[arXiv]</a></p>
+    <ul class="tag-row"><li class="tag">best-arm identification</li><li class="tag">simple regret</li><li class="tag">minimax optimality</li><li class="tag">Bayes optimality</li></ul>
+    <p class="tldr"><span class="tldr-label">In one sentence.</span> A single fixed-budget strategy that is simultaneously asymptotically minimax optimal and Bayes optimal for the simple regret, with upper bounds matching the lower bounds including constants.</p>
+  </section>
+  <section class="section-page prose">
+    <h2 class="section-title">Two criteria, usually two strategies</h2>
+<p>A fixed-budget experiment can be judged in two ways. Minimax optimality asks how a strategy performs against
+the worst instance it could face; Bayes optimality asks how it performs on average against a prior. These
+criteria normally push a design in different directions, and the experimenter is asked to pick one in advance.</p>
+<p>This paper shows that the choice is unnecessary: one strategy attains both, asymptotically.</p>
+    <h2 class="section-title">The strategy</h2>
+<p>The procedure has a sampling phase followed by a recommendation phase, and the sampling phase itself has two
+stages:</p>
+<ol>
+  <li><strong>Pilot stage.</strong> Allocate samples uniformly across arms in order to eliminate clearly
+      suboptimal arms and to estimate the outcome variances.</li>
+  <li><strong>Main stage.</strong> Solve a Gaussian minimax game, which yields both a sampling policy and a
+      decision rule, and allocate the remaining budget according to that policy.</li>
+</ol>
+<p>The recommendation phase then applies the decision rule obtained from the game.</p>
+    <h2 class="section-title">Guarantees</h2>
+<ul>
+  <li>The strategy is simultaneously asymptotically minimax optimal and Bayes optimal for the simple regret.</li>
+  <li>The upper bounds coincide exactly with the lower bounds, including the constant terms.</li>
+  <li>The lower bounds hold against every adaptive experiment and for every fixed number of arms.</li>
+  <li>The strategy attains them without knowing the outcome distributions or the prior.</li>
+</ul>
+  </section>
+  <section class="section-page">
+    <h2 class="section-title">Related</h2>
+    <ul class="link-index"><li><a href="../projects/best-arm-identification.html">Best-Arm Identification and Treatment Choice</a> <span class="meta">(project)</span></li><li><a href="../papers/adaptive-experimental-design-policy-learning.html">Adaptive Sampling-Policy Learning (PLAS)</a> <span class="meta">(paper)</span></li><li><a href="../papers/generalized-neyman-allocation.html">Generalized Neyman Allocation</a> <span class="meta">(paper)</span></li><li><a href="../papers/contextual-best-arm-identification.html">Contextual Best Arm Identification</a> <span class="meta">(paper)</span></li></ul>
+    <p class="meta">See the <a href="../research.html">full publication list</a>.</p>
+  </section>
+</main>
+</body>
+</html>

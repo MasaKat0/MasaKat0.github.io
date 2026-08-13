@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contextual Best Arm Identification - Masahiro Kato</title>
+  <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-group">
+      <a href="../index.html">Home</a>
+      <a href="../research.html">Research</a>
+      <a href="../projects.html">Projects</a>
+      <a href="../papers.html" aria-current="page">Papers</a>
+      <a href="../book.html">Books</a>
+      <a href="https://www.mkato.jp/" target="_blank" rel="noopener noreferrer">日本語</a>
+    </div>
+    <div class="nav-group">
+      <a href="https://www.linkedin.com/in/masahiro-kat0/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/MasaKat0" target="_blank" rel="noopener noreferrer">Github</a>
+      <a href="https://speakerdeck.com/masakat0" target="_blank" rel="noopener noreferrer">SpeakerDeck</a>
+      <a href="https://www.instagram.com/mkat0/?hl=ja" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://twitter.com/masakat0" target="_blank" rel="noopener noreferrer">Twitter</a>
+      <a href="../materials/CurriculumVitae.pdf" target="_blank" rel="noopener">CV</a>
+    </div>
+  </nav>
+</header>
+<main>
+  <p class="breadcrumb"><a href="../papers.html">Papers</a> &rsaquo; Contextual Best Arm Identification</p>
+  <h1 class="page-title">The Role of Contextual Information in Best Arm Identification</h1>
+  <section class="section-page paper-head">
+    <p class="paper-authors">Masahiro Kato and Kaito Ariu</p>
+    <p class="paper-venue">Journal of Machine Learning Research (JMLR).</p>
+    <p class="link-list"><a href="https://arxiv.org/abs/2106.14077" target="_blank" rel="noopener noreferrer">[arXiv]</a></p>
+    <ul class="tag-row"><li class="tag">best-arm identification</li><li class="tag">fixed confidence</li><li class="tag">Track-and-Stop</li><li class="tag">sample complexity</li></ul>
+    <p class="tldr"><span class="tldr-label">In one sentence.</span> Covariates observed during the experiment reduce the number of samples needed to identify the arm with the best marginalized mean reward, and a context-aware Track-and-Stop attains the instance-specific lower bound.</p>
+  </section>
+  <section class="section-page prose">
+    <h2 class="section-title">Setting</h2>
+<p>Fixed-confidence best-arm identification with contextual information: a covariate is observed in each round
+and can be used when choosing which arm to draw, but the quantity of interest is the mean reward
+<em>marginalized</em> over the covariate distribution. The goal is to identify the best arm with as few samples
+as possible subject to a given error rate.</p>
+<p>The interesting tension is that context is useful for sampling even though it does not appear in the target.
+Contexts differ in how informative they are about which arm is better, and an experimenter who can condition
+the allocation on the realized context can extract more information per sample.</p>
+    <h2 class="section-title">Contributions</h2>
+<ul>
+  <li>Instance-specific sample complexity lower bounds for the problem.</li>
+  <li>A context-aware version of the Track-and-Stop strategy, in which the proportion of arm draws tracks the
+      set of optimal allocations.</li>
+  <li>A proof that the expected number of arm draws matches the lower bound asymptotically.</li>
+  <li>A comparison showing the improvement over the context-free result of Garivier &amp; Kaufmann (2016), and
+      experiments confirming faster identification.</li>
+</ul>
+  </section>
+  <section class="section-page">
+    <h2 class="section-title">Related</h2>
+    <ul class="link-index"><li><a href="../projects/best-arm-identification.html">Best-Arm Identification and Treatment Choice</a> <span class="meta">(project)</span></li><li><a href="../papers/adaptive-experimental-design-policy-learning.html">Adaptive Sampling-Policy Learning (PLAS)</a> <span class="meta">(paper)</span></li><li><a href="../papers/generalized-neyman-allocation.html">Generalized Neyman Allocation</a> <span class="meta">(paper)</span></li><li><a href="../papers/minimax-bayes-best-arm-identification.html">Minimax and Bayes Optimal BAI</a> <span class="meta">(paper)</span></li></ul>
+    <p class="meta">See the <a href="../research.html">full publication list</a>.</p>
+  </section>
+</main>
+</body>
+</html>

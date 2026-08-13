@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Debiased Machine Learning and Riesz Regression - Masahiro Kato</title>
+  <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-group">
+      <a href="../index.html">Home</a>
+      <a href="../research.html">Research</a>
+      <a href="../projects.html" aria-current="page">Projects</a>
+      <a href="../papers.html">Papers</a>
+      <a href="../book.html">Books</a>
+      <a href="https://www.mkato.jp/" target="_blank" rel="noopener noreferrer">日本語</a>
+    </div>
+    <div class="nav-group">
+      <a href="https://www.linkedin.com/in/masahiro-kat0/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/MasaKat0" target="_blank" rel="noopener noreferrer">Github</a>
+      <a href="https://speakerdeck.com/masakat0" target="_blank" rel="noopener noreferrer">SpeakerDeck</a>
+      <a href="https://www.instagram.com/mkat0/?hl=ja" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://twitter.com/masakat0" target="_blank" rel="noopener noreferrer">Twitter</a>
+      <a href="../materials/CurriculumVitae.pdf" target="_blank" rel="noopener">CV</a>
+    </div>
+  </nav>
+</header>
+<main>
+  <p class="breadcrumb"><a href="../projects.html">Projects</a> &rsaquo; Debiased Machine Learning and Riesz Regression</p>
+  <h1 class="page-title">Debiased Machine Learning and Riesz Regression</h1>
+  <p class="lead">Machine learning estimates of causal and structural parameters are biased by their own regularization. This project is about the correction term — how to estimate it, and what estimating it well buys you.</p>
+  <section class="section-page prose">
+    <ul class="tag-row"><li class="tag">debiased machine learning</li><li class="tag">Riesz representer</li><li class="tag">Neyman orthogonality</li><li class="tag">semiparametrics</li></ul>
+    <h2 class="section-title">The question</h2>
+<p>Plug a flexible machine learning fit into a causal estimand and the regularization that made the fit
+possible leaves a first-order bias behind. Debiased machine learning removes it with a Neyman-orthogonal score
+whose correction term is built from the <em>Riesz representer</em> of the target functional — inverse propensity
+weights for the average treatment effect, and their analogues elsewhere.</p>
+<p>So the accuracy of the whole procedure is inherited from the quality of the representer estimate. Several
+methods exist for that step — Riesz regression, tailored loss minimization, covariate balancing, density ratio
+fitting — developed separately, with separate justifications. Are they instances of one thing?</p>
+    <h2 class="section-title">A unified answer</h2>
+<p><a href="../papers/generalized-riesz-regression.html">Generalized Riesz regression</a> estimates the
+representer by minimizing a Bregman divergence. Squared distance recovers Riesz regression; KL divergence
+recovers tailored loss minimization; other divergences give new estimators. Two properties follow from the
+structure rather than being imposed:</p>
+<ul>
+  <li><strong>Automatic covariate balancing</strong> — for suitable divergence and link pairs, the dual of the
+      fitting problem <em>is</em> a covariate balancing problem.</li>
+  <li><strong>Automatic Neyman orthogonalization</strong> — the representer-weighted outcome average is Neyman
+      orthogonal without estimating the regression function, which also marks a concrete difference between
+      debiased machine learning and targeted maximum likelihood estimation.</li>
+</ul>
+<p>Convergence is analyzed for RKHS and neural network classes, and the framework is released as the
+<a href="https://github.com/MasaKat0/genriesz" target="_blank" rel="noopener noreferrer">genriesz</a> Python package.</p>
+    <h2 class="section-title">Related threads</h2>
+<ul>
+  <li><em>ScoreMatchingRiesz</em> (ICML 2026) estimates the representer by score matching and applies it to
+      policy path estimation.</li>
+  <li><a href="../papers/importance-weighting-moment-restrictions.html">Importance weighting for conditional
+      moment restrictions</a> (ICLR 2022, spotlight) makes nonparametric instrumental variable estimation
+      tractable with flexible models.</li>
+  <li>Double debiased covariate shift adaptation
+      (<a href="https://arxiv.org/abs/2310.16638" target="_blank" rel="noopener noreferrer">arXiv:2310.16638</a>) makes
+      covariate shift correction robust to error in the density ratio estimate itself.</li>
+  <li>A technical note on the doubly robust estimator in regression discontinuity designs
+      (<a href="https://arxiv.org/abs/2411.07978" target="_blank" rel="noopener noreferrer">arXiv:2411.07978</a>).</li>
+</ul>
+    <h2 class="section-title">Software</h2>
+<p><strong>genriesz</strong> — specify the target functional, the representer model, and the Bregman
+divergence; the package constructs the link function, cross-fits, and returns estimates with inference for
+average treatment effects, treatment-specific means, and marginal effects.
+<a href="https://github.com/MasaKat0/genriesz" target="_blank" rel="noopener noreferrer">GitHub</a> &middot;
+<a href="https://genriesz.readthedocs.io/" target="_blank" rel="noopener noreferrer">Documentation</a></p>
+  </section>
+  <section class="section-page">
+    <h2 class="section-title">Papers in this project</h2>
+    <ul class="link-index spaced"><li><a href="../papers/generalized-riesz-regression.html">A Unified Framework for Debiased Machine Learning: Riesz Representer Fitting under Bregman Divergence</a><br><span class="meta">Masahiro Kato &mdash; Preprint, 2026.</span></li><li><a href="../papers/importance-weighting-moment-restrictions.html">Learning Causal Models from Conditional Moment Restrictions by Importance Weighting</a><br><span class="meta">Masahiro Kato, Masaaki Imaizumi, Kenichiro McAlinn, Shota Yasui, and Haruo Kakehi &mdash; International Conference on Learning Representations (ICLR), 2022. Spotlight (top 4%, 176/3391).</span></li></ul>
+    <p class="meta">Each entry links to a short note; the <a href="../research.html">publication list</a> has the complete record.</p>
+  </section>
+  <section class="section-page">
+    <h2 class="section-title">Other projects</h2>
+    <ul class="link-index"><li><a href="../projects/ai-and-decision-making.html">AI, LLMs, and Economic Decision Making</a></li><li><a href="../projects/adaptive-experimental-design.html">Adaptive Experimental Design</a></li><li><a href="../projects/best-arm-identification.html">Best-Arm Identification and Treatment Choice</a></li><li><a href="../projects/causal-inference.html">Causal Inference and Off-Policy Evaluation</a></li><li><a href="../projects/density-ratio-estimation.html">Density Ratio Estimation, Weak Supervision, and Anomaly Detection</a></li><li><a href="../projects/finance.html">Portfolio Optimization and Financial Engineering</a></li></ul>
+  </section>
+</main>
+</body>
+</html>

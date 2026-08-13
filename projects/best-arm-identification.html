@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Best-Arm Identification and Treatment Choice - Masahiro Kato</title>
+  <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-group">
+      <a href="../index.html">Home</a>
+      <a href="../research.html">Research</a>
+      <a href="../projects.html" aria-current="page">Projects</a>
+      <a href="../papers.html">Papers</a>
+      <a href="../book.html">Books</a>
+      <a href="https://www.mkato.jp/" target="_blank" rel="noopener noreferrer">日本語</a>
+    </div>
+    <div class="nav-group">
+      <a href="https://www.linkedin.com/in/masahiro-kat0/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/MasaKat0" target="_blank" rel="noopener noreferrer">Github</a>
+      <a href="https://speakerdeck.com/masakat0" target="_blank" rel="noopener noreferrer">SpeakerDeck</a>
+      <a href="https://www.instagram.com/mkat0/?hl=ja" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://twitter.com/masakat0" target="_blank" rel="noopener noreferrer">Twitter</a>
+      <a href="../materials/CurriculumVitae.pdf" target="_blank" rel="noopener">CV</a>
+    </div>
+  </nav>
+</header>
+<main>
+  <p class="breadcrumb"><a href="../projects.html">Projects</a> &rsaquo; Best-Arm Identification and Treatment Choice</p>
+  <h1 class="page-title">Best-Arm Identification and Treatment Choice</h1>
+  <p class="lead">Finding the best option under a fixed budget of trials — and pinning down the exact limits of how well that can be done.</p>
+  <section class="section-page prose">
+    <ul class="tag-row"><li class="tag">best-arm identification</li><li class="tag">fixed budget</li><li class="tag">minimax optimality</li><li class="tag">bandits</li></ul>
+    <h2 class="section-title">The question</h2>
+<p>Given a budget of experimental units and several treatments, allocate the budget and then recommend one arm.
+How small can the probability of recommending the wrong arm be, or how small can the simple regret be, and
+which strategy achieves it?</p>
+<p>The same problem is studied in two literatures under two names — best-arm identification in bandits,
+treatment choice in econometrics — and the results below are stated so that they apply to both. The recurring
+technical difficulty is that upper and lower bounds in the fixed-budget setting have historically failed to
+match, leaving the optimal strategy unknown even asymptotically.</p>
+    <h2 class="section-title">Closing the gap</h2>
+<ul>
+  <li><a href="../papers/minimax-bayes-best-arm-identification.html">Minimax and Bayes optimal best-arm
+      identification</a> gives a single strategy that is simultaneously asymptotically minimax and Bayes optimal
+      for the simple regret, with bounds that match including constant terms, attained without knowing the
+      outcome distributions or the prior.</li>
+  <li><a href="../papers/generalized-neyman-allocation.html">The Generalized Neyman Allocation</a> resolves
+      the worst-case problem in the small-gap regime, where the misidentification bounds match exactly — the
+      regime in which the problem is genuinely hard.</li>
+  <li><a href="../papers/contextual-best-arm-identification.html">The role of contextual information</a>
+      (JMLR) shows how covariates observed during the experiment reduce sample complexity even when the target
+      is a marginalized mean, via a context-aware Track-and-Stop that matches the instance-specific bound.</li>
+</ul>
+<p>Further work in this direction includes optimal simple regret in Bayesian best-arm identification
+(<i>Mathematics of Operations Research</i>) and a comment on adaptive treatment assignment in experiments for
+policy choice (revise and resubmit at <i>Econometrica</i>).</p>
+    <h2 class="section-title">Adjacent: bandit algorithms</h2>
+<p>The sequential allocation machinery is shared with regret-minimizing bandits. Work on best-of-both-worlds
+linear contextual bandits (<i>TMLR</i>) and its generalization LC-Tsallis-INF (AISTATS 2025) develops
+algorithms that are simultaneously near-optimal in stochastic and adversarial environments, without being told
+which one they are in.</p>
+  </section>
+  <section class="section-page">
+    <h2 class="section-title">Papers in this project</h2>
+    <ul class="link-index spaced"><li><a href="../papers/adaptive-experimental-design-policy-learning.html">Adaptive Experimental Design for Policy Learning</a><br><span class="meta">Masahiro Kato, Kyohei Okumura, Takuya Ishihara, and Toru Kitagawa &mdash; Working paper.</span></li><li><a href="../papers/generalized-neyman-allocation.html">Adaptive Generalized Neyman Allocation: Local Asymptotic Minimax Optimal Best Arm Identification</a><br><span class="meta">Masahiro Kato &mdash; Working paper.</span></li><li><a href="../papers/minimax-bayes-best-arm-identification.html">Minimax and Bayes Optimal Best-Arm Identification</a><br><span class="meta">Masahiro Kato &mdash; Working paper.</span></li><li><a href="../papers/contextual-best-arm-identification.html">The Role of Contextual Information in Best Arm Identification</a><br><span class="meta">Masahiro Kato and Kaito Ariu &mdash; Journal of Machine Learning Research (JMLR).</span></li></ul>
+    <p class="meta">Each entry links to a short note; the <a href="../research.html">publication list</a> has the complete record.</p>
+  </section>
+  <section class="section-page">
+    <h2 class="section-title">Other projects</h2>
+    <ul class="link-index"><li><a href="../projects/ai-and-decision-making.html">AI, LLMs, and Economic Decision Making</a></li><li><a href="../projects/adaptive-experimental-design.html">Adaptive Experimental Design</a></li><li><a href="../projects/debiased-machine-learning.html">Debiased Machine Learning and Riesz Regression</a></li><li><a href="../projects/causal-inference.html">Causal Inference and Off-Policy Evaluation</a></li><li><a href="../projects/density-ratio-estimation.html">Density Ratio Estimation, Weak Supervision, and Anomaly Detection</a></li><li><a href="../projects/finance.html">Portfolio Optimization and Financial Engineering</a></li></ul>
+  </section>
+</main>
+</body>
+</html>

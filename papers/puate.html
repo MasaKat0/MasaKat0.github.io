@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PUATE - Masahiro Kato</title>
+  <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-group">
+      <a href="../index.html">Home</a>
+      <a href="../research.html">Research</a>
+      <a href="../projects.html">Projects</a>
+      <a href="../papers.html" aria-current="page">Papers</a>
+      <a href="../book.html">Books</a>
+      <a href="https://www.mkato.jp/" target="_blank" rel="noopener noreferrer">日本語</a>
+    </div>
+    <div class="nav-group">
+      <a href="https://www.linkedin.com/in/masahiro-kat0/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/MasaKat0" target="_blank" rel="noopener noreferrer">Github</a>
+      <a href="https://speakerdeck.com/masakat0" target="_blank" rel="noopener noreferrer">SpeakerDeck</a>
+      <a href="https://www.instagram.com/mkat0/?hl=ja" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://twitter.com/masakat0" target="_blank" rel="noopener noreferrer">Twitter</a>
+      <a href="../materials/CurriculumVitae.pdf" target="_blank" rel="noopener">CV</a>
+    </div>
+  </nav>
+</header>
+<main>
+  <p class="breadcrumb"><a href="../papers.html">Papers</a> &rsaquo; PUATE</p>
+  <h1 class="page-title">PUATE: Semiparametric Efficient Average Treatment Effect Estimation from Treated (Positive) and Unlabeled Units</h1>
+  <section class="section-page paper-head">
+    <p class="paper-authors">Masahiro Kato, Fumiaki Kozai, and Ryo Inokuchi</p>
+    <p class="paper-venue">Advances in Neural Information Processing Systems (NeurIPS), 2025.</p>
+    <p class="link-list"><a href="https://arxiv.org/abs/2501.19345" target="_blank" rel="noopener noreferrer">[arXiv]</a></p>
+    <ul class="tag-row"><li class="tag">causal inference</li><li class="tag">PU learning</li><li class="tag">missing data</li><li class="tag">semiparametric efficiency</li></ul>
+    <p class="tldr"><span class="tldr-label">In one sentence.</span> Efficiency bounds and efficient ATE estimators for the case where the data contain a treated group and an unlabeled group whose treatment status is unknown.</p>
+  </section>
+  <section class="section-page prose">
+    <h2 class="section-title">A common data problem</h2>
+<p>Textbook treatment effect estimation assumes each unit is known to be treated or untreated. In practice one
+often has a record of who was treated and a much larger pool of units whose treatment status was simply never
+recorded. The unlabeled pool is a mixture of treated and untreated units, in unknown proportion.</p>
+<p>This is a variant of learning from positive and unlabeled data, and equivalently a special case of treatment
+effect estimation with missing data — but the missingness is in the treatment indicator rather than in the
+outcome, which changes the identification and efficiency analysis.</p>
+    <h2 class="section-title">Results</h2>
+<ul>
+  <li>Derivation of the semiparametric efficiency bounds for this observation scheme, which characterize the
+      lowest asymptotic variance achievable by any regular estimator.</li>
+  <li>Construction of semiparametric efficient ATE estimators that attain those bounds.</li>
+</ul>
+<p>The results connect two literatures that rarely talk to each other: causal inference with missing data, and
+weakly supervised learning.</p>
+  </section>
+  <section class="section-page">
+    <h2 class="section-title">Related</h2>
+    <ul class="link-index"><li><a href="../projects/causal-inference.html">Causal Inference and Off-Policy Evaluation</a> <span class="meta">(project)</span></li><li><a href="../projects/density-ratio-estimation.html">Density Ratio Estimation, Weak Supervision, and Anomaly Detection</a> <span class="meta">(project)</span></li><li><a href="../papers/active-adaptive-experimental-design.html">Active Adaptive Experimental Design</a> <span class="meta">(paper)</span></li><li><a href="../papers/adaptive-experimental-design-policy-learning.html">Adaptive Sampling-Policy Learning (PLAS)</a> <span class="meta">(paper)</span></li><li><a href="../papers/importance-weighting-moment-restrictions.html">Importance Weighting for Conditional Moment Restrictions</a> <span class="meta">(paper)</span></li></ul>
+    <p class="meta">See the <a href="../research.html">full publication list</a>.</p>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Importance Weighting for Conditional Moment Restrictions - Masahiro Kato</title>
+  <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-group">
+      <a href="../index.html">Home</a>
+      <a href="../research.html">Research</a>
+      <a href="../projects.html">Projects</a>
+      <a href="../papers.html" aria-current="page">Papers</a>
+      <a href="../book.html">Books</a>
+      <a href="https://www.mkato.jp/" target="_blank" rel="noopener noreferrer">日本語</a>
+    </div>
+    <div class="nav-group">
+      <a href="https://www.linkedin.com/in/masahiro-kat0/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/MasaKat0" target="_blank" rel="noopener noreferrer">Github</a>
+      <a href="https://speakerdeck.com/masakat0" target="_blank" rel="noopener noreferrer">SpeakerDeck</a>
+      <a href="https://www.instagram.com/mkat0/?hl=ja" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://twitter.com/masakat0" target="_blank" rel="noopener noreferrer">Twitter</a>
+      <a href="../materials/CurriculumVitae.pdf" target="_blank" rel="noopener">CV</a>
+    </div>
+  </nav>
+</header>
+<main>
+  <p class="breadcrumb"><a href="../papers.html">Papers</a> &rsaquo; Importance Weighting for Conditional Moment Restrictions</p>
+  <h1 class="page-title">Learning Causal Models from Conditional Moment Restrictions by Importance Weighting</h1>
+  <section class="section-page paper-head">
+    <p class="paper-authors">Masahiro Kato, Masaaki Imaizumi, Kenichiro McAlinn, Shota Yasui, and Haruo Kakehi</p>
+    <p class="paper-venue">International Conference on Learning Representations (ICLR), 2022. Spotlight (top 4%, 176/3391).</p>
+    <p class="link-list"><a href="https://openreview.net/forum?id=7twQI5VnC8" target="_blank" rel="noopener noreferrer">[OpenReview]</a><a href="https://arxiv.org/abs/2108.01312" target="_blank" rel="noopener noreferrer">[arXiv]</a><a href="../materials/slide/npiv.pdf" target="_blank" rel="noopener">[Slides]</a><a href="../materials/poster/IWMM.pdf" target="_blank" rel="noopener">[Poster]</a></p>
+    <ul class="tag-row"><li class="tag">conditional moment restrictions</li><li class="tag">instrumental variables</li><li class="tag">density ratio</li><li class="tag">nonparametric estimation</li></ul>
+    <p class="tldr"><span class="tldr-label">In one sentence.</span> Conditional moment restrictions are converted into unconditional ones by importance weighting with a conditional density ratio estimator, which makes flexible models — including neural networks — usable for nonparametric instrumental variable problems.</p>
+  </section>
+  <section class="section-page prose">
+    <h2 class="section-title">Why conditional restrictions are hard</h2>
+<p>Many causal models are defined by a moment condition that must hold <em>conditional</em> on an instrument or
+a covariate, rather than on average. Unconditional moment restrictions can be handled by standard GMM-style
+machinery; conditional ones cannot, because a single conditional restriction is really a continuum of
+restrictions. In high dimensions this becomes a serious obstacle, and the usual workarounds — sieves, kernel
+weighting, adversarial formulations — each carry their own tuning burden.</p>
+    <h2 class="section-title">The transformation</h2>
+<p>The paper transforms conditional moment restrictions into unconditional ones by importance weighting, using
+an estimator of the conditional density ratio as the weight. Once the problem is unconditional, the
+nonparametric function defined by the restriction can be estimated by ordinary risk minimization, and the model
+class is unconstrained: neural networks and other flexible learners can be plugged in directly.</p>
+    <h2 class="section-title">Guarantees</h2>
+<p>The estimation error is analyzed to give theoretical support for the transformation, and experiments confirm
+that the approach behaves as the analysis predicts. The framework is general, applying to a wide range of
+methods rather than to one estimator.</p>
+  </section>
+  <section class="section-page">
+    <h2 class="section-title">Related</h2>
+    <ul class="link-index"><li><a href="../projects/debiased-machine-learning.html">Debiased Machine Learning and Riesz Regression</a> <span class="meta">(project)</span></li><li><a href="../projects/causal-inference.html">Causal Inference and Off-Policy Evaluation</a> <span class="meta">(project)</span></li><li><a href="../projects/density-ratio-estimation.html">Density Ratio Estimation, Weak Supervision, and Anomaly Detection</a> <span class="meta">(project)</span></li><li><a href="../papers/generalized-riesz-regression.html">Generalized Riesz Regression</a> <span class="meta">(paper)</span></li><li><a href="../papers/active-adaptive-experimental-design.html">Active Adaptive Experimental Design</a> <span class="meta">(paper)</span></li><li><a href="../papers/adaptive-experimental-design-policy-learning.html">Adaptive Sampling-Policy Learning (PLAS)</a> <span class="meta">(paper)</span></li></ul>
+    <p class="meta">See the <a href="../research.html">full publication list</a>.</p>
+  </section>
+</main>
+</body>
+</html>

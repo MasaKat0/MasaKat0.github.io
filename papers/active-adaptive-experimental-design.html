@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Active Adaptive Experimental Design - Masahiro Kato</title>
+  <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-group">
+      <a href="../index.html">Home</a>
+      <a href="../research.html">Research</a>
+      <a href="../projects.html">Projects</a>
+      <a href="../papers.html" aria-current="page">Papers</a>
+      <a href="../book.html">Books</a>
+      <a href="https://www.mkato.jp/" target="_blank" rel="noopener noreferrer">日本語</a>
+    </div>
+    <div class="nav-group">
+      <a href="https://www.linkedin.com/in/masahiro-kat0/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/MasaKat0" target="_blank" rel="noopener noreferrer">Github</a>
+      <a href="https://speakerdeck.com/masakat0" target="_blank" rel="noopener noreferrer">SpeakerDeck</a>
+      <a href="https://www.instagram.com/mkat0/?hl=ja" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://twitter.com/masakat0" target="_blank" rel="noopener noreferrer">Twitter</a>
+      <a href="../materials/CurriculumVitae.pdf" target="_blank" rel="noopener">CV</a>
+    </div>
+  </nav>
+</header>
+<main>
+  <p class="breadcrumb"><a href="../papers.html">Papers</a> &rsaquo; Active Adaptive Experimental Design</p>
+  <h1 class="page-title">Active Adaptive Experimental Design for Treatment Effect Estimation with Covariate Choices</h1>
+  <section class="section-page paper-head">
+    <p class="paper-authors">Masahiro Kato, Akihiro Oga, Wataru Komatsubara, and Ryo Inokuchi</p>
+    <p class="paper-venue">International Conference on Machine Learning (ICML), 2024. Oral presentation (top 1.5%).</p>
+    <p class="link-list"><a href="https://proceedings.mlr.press/v235/kato24a.html" target="_blank" rel="noopener noreferrer">[PMLR]</a><a href="https://arxiv.org/abs/2403.03589" target="_blank" rel="noopener noreferrer">[arXiv]</a><a href="https://speakerdeck.com/masakat0/active-adaptive-experimental-design-for-treatment-effect-estimation-with-covariate-choices" target="_blank" rel="noopener noreferrer">[Slides]</a></p>
+    <ul class="tag-row"><li class="tag">adaptive experiments</li><li class="tag">semiparametric efficiency</li><li class="tag">ATE</li><li class="tag">covariate design</li></ul>
+    <p class="tldr"><span class="tldr-label">In one sentence.</span> If the experimenter can choose who enters the experiment as well as what they receive, then jointly optimizing the covariate density and the propensity score reaches a strictly lower semiparametric efficiency bound than optimizing the propensity score alone.</p>
+  </section>
+  <section class="section-page prose">
+    <h2 class="section-title">Setting</h2>
+<p>In each round of the experiment the experimenter samples a unit, assigns a treatment, and immediately
+observes the outcome. At the end of the experiment the average treatment effect is estimated from the
+accumulated sample, and the design is judged by the asymptotic variance of that estimate.</p>
+<p>The existing literature on adaptive experimental design treats the <em>propensity score</em> — the
+treatment-assignment probability — as the design variable, and adapts it as the experiment reveals which arms
+are noisier. This paper adds a second design variable: the <strong>covariate density</strong>, i.e. which
+covariate profiles the experimenter chooses to enroll in the first place.</p>
+    <h2 class="section-title">What the paper does</h2>
+<ol>
+  <li>Derives the efficient covariate density and propensity score that minimize the semiparametric efficiency
+      bound, and shows that optimizing both lowers the bound more than optimizing the propensity score alone.</li>
+  <li>Designs an adaptive experiment that estimates these two quantities sequentially from the data collected
+      so far, and uses them to decide whom to sample next and which treatment to assign.</li>
+  <li>Proposes an ATE estimator whose asymptotic variance coincides with the minimized bound.</li>
+</ol>
+    <h2 class="section-title">When this design is the right tool</h2>
+<p>Two conditions have to hold: the experimenter can decide whether to include a unit after observing its
+covariates, and outcomes are observed quickly enough to inform later rounds. Where both hold and each
+observation is expensive — advertising trials, or clinical studies where enrollment is designed rather than
+merely accepted — the efficiency gain translates directly into a smaller experiment.</p>
+  </section>
+  <section class="section-page">
+    <h2 class="section-title">Related</h2>
+    <ul class="link-index"><li><a href="../projects/adaptive-experimental-design.html">Adaptive Experimental Design</a> <span class="meta">(project)</span></li><li><a href="../projects/causal-inference.html">Causal Inference and Off-Policy Evaluation</a> <span class="meta">(project)</span></li><li><a href="../papers/adaptive-experimental-design-policy-learning.html">Adaptive Sampling-Policy Learning (PLAS)</a> <span class="meta">(paper)</span></li><li><a href="../papers/generalized-neyman-allocation.html">Generalized Neyman Allocation</a> <span class="meta">(paper)</span></li><li><a href="../papers/puate.html">PUATE</a> <span class="meta">(paper)</span></li></ul>
+    <p class="meta">See the <a href="../research.html">full publication list</a>.</p>
+  </section>
+</main>
+</body>
+</html>

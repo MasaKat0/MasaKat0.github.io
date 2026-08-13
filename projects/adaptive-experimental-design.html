@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adaptive Experimental Design - Masahiro Kato</title>
+  <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-group">
+      <a href="../index.html">Home</a>
+      <a href="../research.html">Research</a>
+      <a href="../projects.html" aria-current="page">Projects</a>
+      <a href="../papers.html">Papers</a>
+      <a href="../book.html">Books</a>
+      <a href="https://www.mkato.jp/" target="_blank" rel="noopener noreferrer">日本語</a>
+    </div>
+    <div class="nav-group">
+      <a href="https://www.linkedin.com/in/masahiro-kat0/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/MasaKat0" target="_blank" rel="noopener noreferrer">Github</a>
+      <a href="https://speakerdeck.com/masakat0" target="_blank" rel="noopener noreferrer">SpeakerDeck</a>
+      <a href="https://www.instagram.com/mkat0/?hl=ja" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://twitter.com/masakat0" target="_blank" rel="noopener noreferrer">Twitter</a>
+      <a href="../materials/CurriculumVitae.pdf" target="_blank" rel="noopener">CV</a>
+    </div>
+  </nav>
+</header>
+<main>
+  <p class="breadcrumb"><a href="../projects.html">Projects</a> &rsaquo; Adaptive Experimental Design</p>
+  <h1 class="page-title">Adaptive Experimental Design</h1>
+  <p class="lead">Designing experiments that use what they have already learned — to estimate an effect precisely, or to choose the right policy, with fewer units.</p>
+  <section class="section-page prose">
+    <ul class="tag-row"><li class="tag">adaptive experiments</li><li class="tag">semiparametric efficiency</li><li class="tag">policy learning</li><li class="tag">ATE</li></ul>
+    <h2 class="section-title">The question</h2>
+<p>A fixed randomized design commits to an allocation before any data exist. But an experiment produces
+information as it runs: which arms are noisy, which covariate strata are informative, which comparisons are
+already settled. An adaptive design feeds that information back into the allocation.</p>
+<p>The theoretical questions are how much can be gained, what the limit of the gain is, and whether a
+sequentially estimated design can attain that limit. The answers depend on what the experiment is <em>for</em>:
+estimating an average treatment effect precisely is a different objective from choosing the best policy, and
+the optimal designs differ accordingly.</p>
+    <h2 class="section-title">Designing for estimation</h2>
+<p>The classical target is the semiparametric efficiency bound for the average treatment effect, and the
+classical design variable is the propensity score. <a href="../papers/active-adaptive-experimental-design.html">Active
+adaptive experimental design</a> (ICML 2024, oral) adds a second design variable — the covariate density, i.e.
+which units to enroll — and shows that optimizing both lowers the bound strictly further than optimizing the
+propensity score alone, with an estimator that attains the minimized bound.</p>
+<p>Related work develops efficient adaptive designs for ATE estimation
+(<a href="https://arxiv.org/abs/2002.05308" target="_blank" rel="noopener noreferrer">arXiv:2002.05308</a>, revise and
+resubmit at <i>JASA</i>) and studies the adaptive doubly robust estimator for policy evaluation in adaptive
+experiments, where the sequential dependence of the data breaks standard asymptotics.</p>
+    <h2 class="section-title">Designing for decisions</h2>
+<p>When the deliverable is a rule rather than an estimate, the criterion changes to regret.
+<a href="../papers/adaptive-experimental-design-policy-learning.html">Adaptive Sampling-Policy Learning</a>
+targets worst-case expected simple regret for a context-dependent policy and is minimax rate-optimal for it.
+The allocation this criterion recommends is not the one that minimizes estimation variance.</p>
+<p>The design of experiments for <em>choosing</em> among treatments connects directly to best-arm
+identification and to the econometric treatment-choice literature; that side of the work is collected under
+<a href="../projects/best-arm-identification.html">best-arm identification and treatment choice</a>.</p>
+    <h2 class="section-title">Where it applies</h2>
+<p>The gains are worth having exactly when observations are expensive and outcomes arrive fast enough to inform
+later rounds: advertising and marketing experiments, clinical studies with designed enrollment, and policy
+pilots where the sample is small by construction.</p>
+  </section>
+  <section class="section-page">
+    <h2 class="section-title">Papers in this project</h2>
+    <ul class="link-index spaced"><li><a href="../papers/active-adaptive-experimental-design.html">Active Adaptive Experimental Design for Treatment Effect Estimation with Covariate Choices</a><br><span class="meta">Masahiro Kato, Akihiro Oga, Wataru Komatsubara, and Ryo Inokuchi &mdash; International Conference on Machine Learning (ICML), 2024. Oral presentation (top 1.5%).</span></li><li><a href="../papers/adaptive-experimental-design-policy-learning.html">Adaptive Experimental Design for Policy Learning</a><br><span class="meta">Masahiro Kato, Kyohei Okumura, Takuya Ishihara, and Toru Kitagawa &mdash; Working paper.</span></li><li><a href="../papers/generalized-neyman-allocation.html">Adaptive Generalized Neyman Allocation: Local Asymptotic Minimax Optimal Best Arm Identification</a><br><span class="meta">Masahiro Kato &mdash; Working paper.</span></li></ul>
+    <p class="meta">Each entry links to a short note; the <a href="../research.html">publication list</a> has the complete record.</p>
+  </section>
+  <section class="section-page">
+    <h2 class="section-title">Other projects</h2>
+    <ul class="link-index"><li><a href="../projects/ai-and-decision-making.html">AI, LLMs, and Economic Decision Making</a></li><li><a href="../projects/best-arm-identification.html">Best-Arm Identification and Treatment Choice</a></li><li><a href="../projects/debiased-machine-learning.html">Debiased Machine Learning and Riesz Regression</a></li><li><a href="../projects/causal-inference.html">Causal Inference and Off-Policy Evaluation</a></li><li><a href="../projects/density-ratio-estimation.html">Density Ratio Estimation, Weak Supervision, and Anomaly Detection</a></li><li><a href="../projects/finance.html">Portfolio Optimization and Financial Engineering</a></li></ul>
+  </section>
+</main>
+</body>
+</html>

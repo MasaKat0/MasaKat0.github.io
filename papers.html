@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Papers - Masahiro Kato</title>
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-group">
+      <a href="index.html">Home</a>
+      <a href="research.html">Research</a>
+      <a href="projects.html">Projects</a>
+      <a href="papers.html" aria-current="page">Papers</a>
+      <a href="book.html">Books</a>
+      <a href="https://www.mkato.jp/" target="_blank" rel="noopener noreferrer">日本語</a>
+    </div>
+    <div class="nav-group">
+      <a href="https://www.linkedin.com/in/masahiro-kat0/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/MasaKat0" target="_blank" rel="noopener noreferrer">Github</a>
+      <a href="https://speakerdeck.com/masakat0" target="_blank" rel="noopener noreferrer">SpeakerDeck</a>
+      <a href="https://www.instagram.com/mkat0/?hl=ja" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://twitter.com/masakat0" target="_blank" rel="noopener noreferrer">Twitter</a>
+      <a href="materials/CurriculumVitae.pdf" target="_blank" rel="noopener">CV</a>
+    </div>
+  </nav>
+</header>
+<main>
+  <h1 class="page-title">Papers</h1>
+  <p class="lead">Short notes on selected papers &mdash; what the problem was, what the paper does, and what it establishes &mdash; written to be read before the paper rather than instead of it. The complete list of publications is on the <a href="research.html">Research</a> page.</p>
+  <section class="section-page">
+    <h2 class="section-title"><a href="projects/ai-and-decision-making.html">AI, LLMs, and Economic Decision Making</a></h2>
+    <ul class="link-index spaced">
+      <li><a href="papers/ai-economist-agent.html">AI Economist Agent: An Agentic Framework for Model-Grounded Economic Analysis with RAG, Knowledge Graphs, and Large Language Models</a><br><span class="meta">Masahiro Kato</span><br><span class="meta">Preprint, 2026.</span><br><span class="note-tldr">An agentic framework that lets a language model write economist-style reports while every quantitative claim is produced by an explicit model computation and linked back to a retrieved source.</span></li>
+    </ul>
+  </section>
+  <section class="section-page">
+    <h2 class="section-title"><a href="projects/adaptive-experimental-design.html">Adaptive Experimental Design</a></h2>
+    <ul class="link-index spaced">
+      <li><a href="papers/active-adaptive-experimental-design.html">Active Adaptive Experimental Design for Treatment Effect Estimation with Covariate Choices</a><br><span class="meta">Masahiro Kato, Akihiro Oga, Wataru Komatsubara, and Ryo Inokuchi</span><br><span class="meta">International Conference on Machine Learning (ICML), 2024. Oral presentation (top 1.5%).</span><br><span class="note-tldr">If the experimenter can choose who enters the experiment as well as what they receive, then jointly optimizing the covariate density and the propensity score reaches a strictly lower semiparametric efficiency bound than optimizing the propensity score alone.</span></li>
+      <li><a href="papers/adaptive-experimental-design-policy-learning.html">Adaptive Experimental Design for Policy Learning</a><br><span class="meta">Masahiro Kato, Kyohei Okumura, Takuya Ishihara, and Toru Kitagawa</span><br><span class="meta">Working paper.</span><br><span class="note-tldr">When the deliverable of an experiment is a policy rather than a single recommended arm, the natural criterion is worst-case expected simple regret; the proposed PLAS strategy is minimax rate-optimal for it.</span></li>
+      <li><a href="papers/generalized-neyman-allocation.html">Adaptive Generalized Neyman Allocation: Local Asymptotic Minimax Optimal Best Arm Identification</a><br><span class="meta">Masahiro Kato</span><br><span class="meta">Working paper.</span><br><span class="note-tldr">In the small-gap regime, the Generalized Neyman Allocation attains the worst-case lower bound on the probability of misidentification exactly, constant terms included.</span></li>
+    </ul>
+  </section>
+  <section class="section-page">
+    <h2 class="section-title"><a href="projects/best-arm-identification.html">Best-Arm Identification and Treatment Choice</a></h2>
+    <ul class="link-index spaced">
+      <li><a href="papers/adaptive-experimental-design-policy-learning.html">Adaptive Experimental Design for Policy Learning</a><br><span class="meta">Masahiro Kato, Kyohei Okumura, Takuya Ishihara, and Toru Kitagawa</span><br><span class="meta">Working paper.</span><br><span class="note-tldr">When the deliverable of an experiment is a policy rather than a single recommended arm, the natural criterion is worst-case expected simple regret; the proposed PLAS strategy is minimax rate-optimal for it.</span></li>
+      <li><a href="papers/generalized-neyman-allocation.html">Adaptive Generalized Neyman Allocation: Local Asymptotic Minimax Optimal Best Arm Identification</a><br><span class="meta">Masahiro Kato</span><br><span class="meta">Working paper.</span><br><span class="note-tldr">In the small-gap regime, the Generalized Neyman Allocation attains the worst-case lower bound on the probability of misidentification exactly, constant terms included.</span></li>
+      <li><a href="papers/minimax-bayes-best-arm-identification.html">Minimax and Bayes Optimal Best-Arm Identification</a><br><span class="meta">Masahiro Kato</span><br><span class="meta">Working paper.</span><br><span class="note-tldr">A single fixed-budget strategy that is simultaneously asymptotically minimax optimal and Bayes optimal for the simple regret, with upper bounds matching the lower bounds including constants.</span></li>
+      <li><a href="papers/contextual-best-arm-identification.html">The Role of Contextual Information in Best Arm Identification</a><br><span class="meta">Masahiro Kato and Kaito Ariu</span><br><span class="meta">Journal of Machine Learning Research (JMLR).</span><br><span class="note-tldr">Covariates observed during the experiment reduce the number of samples needed to identify the arm with the best marginalized mean reward, and a context-aware Track-and-Stop attains the instance-specific lower bound.</span></li>
+    </ul>
+  </section>
+  <section class="section-page">
+    <h2 class="section-title"><a href="projects/debiased-machine-learning.html">Debiased Machine Learning and Riesz Regression</a></h2>
+    <ul class="link-index spaced">
+      <li><a href="papers/generalized-riesz-regression.html">A Unified Framework for Debiased Machine Learning: Riesz Representer Fitting under Bregman Divergence</a><br><span class="meta">Masahiro Kato</span><br><span class="meta">Preprint, 2026.</span><br><span class="note-tldr">Fit the Riesz representer by minimizing a Bregman divergence. Squared distance recovers Riesz regression, KL recovers tailored loss minimization, and suitable divergence/link pairs make covariate balancing and Neyman orthogonalization automatic.</span></li>
+      <li><a href="papers/importance-weighting-moment-restrictions.html">Learning Causal Models from Conditional Moment Restrictions by Importance Weighting</a><br><span class="meta">Masahiro Kato, Masaaki Imaizumi, Kenichiro McAlinn, Shota Yasui, and Haruo Kakehi</span><br><span class="meta">International Conference on Learning Representations (ICLR), 2022. Spotlight (top 4%, 176/3391).</span><br><span class="note-tldr">Conditional moment restrictions are converted into unconditional ones by importance weighting with a conditional density ratio estimator, which makes flexible models — including neural networks — usable for nonparametric instrumental variable problems.</span></li>
+    </ul>
+  </section>
+  <section class="section-page">
+    <h2 class="section-title"><a href="projects/causal-inference.html">Causal Inference and Off-Policy Evaluation</a></h2>
+    <ul class="link-index spaced">
+      <li><a href="papers/active-adaptive-experimental-design.html">Active Adaptive Experimental Design for Treatment Effect Estimation with Covariate Choices</a><br><span class="meta">Masahiro Kato, Akihiro Oga, Wataru Komatsubara, and Ryo Inokuchi</span><br><span class="meta">International Conference on Machine Learning (ICML), 2024. Oral presentation (top 1.5%).</span><br><span class="note-tldr">If the experimenter can choose who enters the experiment as well as what they receive, then jointly optimizing the covariate density and the propensity score reaches a strictly lower semiparametric efficiency bound than optimizing the propensity score alone.</span></li>
+      <li><a href="papers/adaptive-experimental-design-policy-learning.html">Adaptive Experimental Design for Policy Learning</a><br><span class="meta">Masahiro Kato, Kyohei Okumura, Takuya Ishihara, and Toru Kitagawa</span><br><span class="meta">Working paper.</span><br><span class="note-tldr">When the deliverable of an experiment is a policy rather than a single recommended arm, the natural criterion is worst-case expected simple regret; the proposed PLAS strategy is minimax rate-optimal for it.</span></li>
+      <li><a href="papers/puate.html">PUATE: Semiparametric Efficient Average Treatment Effect Estimation from Treated (Positive) and Unlabeled Units</a><br><span class="meta">Masahiro Kato, Fumiaki Kozai, and Ryo Inokuchi</span><br><span class="meta">Advances in Neural Information Processing Systems (NeurIPS), 2025.</span><br><span class="note-tldr">Efficiency bounds and efficient ATE estimators for the case where the data contain a treated group and an unlabeled group whose treatment status is unknown.</span></li>
+      <li><a href="papers/importance-weighting-moment-restrictions.html">Learning Causal Models from Conditional Moment Restrictions by Importance Weighting</a><br><span class="meta">Masahiro Kato, Masaaki Imaizumi, Kenichiro McAlinn, Shota Yasui, and Haruo Kakehi</span><br><span class="meta">International Conference on Learning Representations (ICLR), 2022. Spotlight (top 4%, 176/3391).</span><br><span class="note-tldr">Conditional moment restrictions are converted into unconditional ones by importance weighting with a conditional density ratio estimator, which makes flexible models — including neural networks — usable for nonparametric instrumental variable problems.</span></li>
+      <li><a href="papers/off-policy-evaluation-external-validity.html">Off-Policy Evaluation and Learning for External Validity under a Covariate Shift</a><br><span class="meta">Masatoshi Uehara, Masahiro Kato, and Shota Yasui (equal contribution)</span><br><span class="meta">Advances in Neural Information Processing Systems (NeurIPS), 2020. Spotlight (top 3%, 280/9054).</span><br><span class="note-tldr">Off-policy evaluation and learning when the population you will deploy on differs from the population that generated the logs: the paper derives the efficiency bound under covariate shift and gives doubly robust, efficient estimators.</span></li>
+      <li><a href="papers/synthetic-control-density-matching.html">Asymptotically Unbiased Synthetic Control Methods by Density Matching</a><br><span class="meta">Masahiro Kato and Akari Ohda</span><br><span class="meta">Journal of Causal Inference.</span><br><span class="note-tldr">Standard synthetic control weights are biased because donor outcomes are correlated with the error term; matching distributions rather than fitting observed outcomes yields an asymptotically unbiased estimator and a full counterfactual distribution.</span></li>
+    </ul>
+  </section>
+  <section class="section-page">
+    <h2 class="section-title"><a href="projects/density-ratio-estimation.html">Density Ratio Estimation, Weak Supervision, and Anomaly Detection</a></h2>
+    <ul class="link-index spaced">
+      <li><a href="papers/generalized-riesz-regression.html">A Unified Framework for Debiased Machine Learning: Riesz Representer Fitting under Bregman Divergence</a><br><span class="meta">Masahiro Kato</span><br><span class="meta">Preprint, 2026.</span><br><span class="note-tldr">Fit the Riesz representer by minimizing a Bregman divergence. Squared distance recovers Riesz regression, KL recovers tailored loss minimization, and suitable divergence/link pairs make covariate balancing and Neyman orthogonalization automatic.</span></li>
+      <li><a href="papers/puate.html">PUATE: Semiparametric Efficient Average Treatment Effect Estimation from Treated (Positive) and Unlabeled Units</a><br><span class="meta">Masahiro Kato, Fumiaki Kozai, and Ryo Inokuchi</span><br><span class="meta">Advances in Neural Information Processing Systems (NeurIPS), 2025.</span><br><span class="note-tldr">Efficiency bounds and efficient ATE estimators for the case where the data contain a treated group and an unlabeled group whose treatment status is unknown.</span></li>
+      <li><a href="papers/pu-learning-selection-bias.html">Learning from Positive and Unlabeled Data with a Selection Bias</a><br><span class="meta">Masahiro Kato, Takeshi Teshima, and Junya Honda</span><br><span class="meta">International Conference on Learning Representations (ICLR), 2019.</span><br><span class="note-tldr">PU learning normally assumes labeled positives are distributed like unlabeled positives. When labeling is selective that assumption fails; the classifier is then only partially identified, and what can be learned is a scoring function that preserves the order of the class posterior.</span></li>
+      <li><a href="papers/nnbd-density-ratio-estimation.html">Non-negative Bregman Divergence Minimization for Deep Direct Density Ratio Estimation</a><br><span class="meta">Masahiro Kato and Takeshi Teshima</span><br><span class="meta">International Conference on Machine Learning (ICML), 2021.</span><br><span class="note-tldr">Bregman-divergence density ratio estimation overfits badly with deep models because the empirical objective can be driven down without learning the ratio; a non-negative correction removes that failure mode, with a generalization error bound and gains in inlier-based outlier detection.</span></li>
+      <li><a href="papers/importance-weighting-moment-restrictions.html">Learning Causal Models from Conditional Moment Restrictions by Importance Weighting</a><br><span class="meta">Masahiro Kato, Masaaki Imaizumi, Kenichiro McAlinn, Shota Yasui, and Haruo Kakehi</span><br><span class="meta">International Conference on Learning Representations (ICLR), 2022. Spotlight (top 4%, 176/3391).</span><br><span class="note-tldr">Conditional moment restrictions are converted into unconditional ones by importance weighting with a conditional density ratio estimator, which makes flexible models — including neural networks — usable for nonparametric instrumental variable problems.</span></li>
+      <li><a href="papers/off-policy-evaluation-external-validity.html">Off-Policy Evaluation and Learning for External Validity under a Covariate Shift</a><br><span class="meta">Masatoshi Uehara, Masahiro Kato, and Shota Yasui (equal contribution)</span><br><span class="meta">Advances in Neural Information Processing Systems (NeurIPS), 2020. Spotlight (top 3%, 280/9054).</span><br><span class="note-tldr">Off-policy evaluation and learning when the population you will deploy on differs from the population that generated the logs: the paper derives the efficiency bound under covariate shift and gives doubly robust, efficient estimators.</span></li>
+    </ul>
+  </section>
+  <section class="section-page">
+    <h2 class="section-title"><a href="projects/finance.html">Portfolio Optimization and Financial Engineering</a></h2>
+    <ul class="link-index spaced">
+      <li><a href="papers/conformal-predictive-portfolio-selection.html">Conformal Predictive Portfolio Selection</a><br><span class="meta">Masahiro Kato</span><br><span class="meta">JAFEE 2024 Winter Conference.</span><br><span class="note-tldr">Wrap any return predictor in conformal prediction intervals, then choose the portfolio from the intervals rather than from point forecasts — a model-agnostic way to let prediction uncertainty enter the allocation.</span></li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>
